@@ -22,16 +22,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:e5228e5c-fa9b-4027-8094-f96f756af2d3",
+              "_testId": "urn:uuid:c24b4153-5b72-4c5c-988b-39ba77d82971",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "Results are for the current test vectors (version 0.1.0)"
               },
               "_events": {},
               "_eventsCount": 1,
-              "duration": 0,
+              "duration": 1,
               "state": "passed",
               "speed": "fast"
             },
@@ -48,9 +48,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:cee3dc1f-333d-4ba5-aae6-f73cd9d6cbc4",
+              "_testId": "urn:uuid:c52c6cbb-4a7b-4613-ae3b-c3abffbbd771",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "Input that does not conform to the did-url rule ends processing with INVALID_DID_URL"
@@ -58,7 +58,7 @@
               "_events": {},
               "_eventsCount": 1,
               "link": "https://w3c.github.io/did-resolution/#prepare-for-resolution",
-              "duration": 0,
+              "duration": 1,
               "state": "passed",
               "speed": "fast"
             },
@@ -75,9 +75,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:7d0079f5-dee9-40a6-8b32-069c3e502b87",
+              "_testId": "urn:uuid:7087ba5f-467a-4f9d-8d7d-96cd0155f910",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "Method names must be lowercase, so this does not conform to the did-url rule"
@@ -85,7 +85,7 @@
               "_events": {},
               "_eventsCount": 1,
               "link": "https://w3c.github.io/did-resolution/#prepare-for-resolution",
-              "duration": 0,
+              "duration": 1,
               "state": "passed",
               "speed": "fast"
             },
@@ -102,9 +102,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:8d76ff48-d63e-4155-9c71-dcc2d898b130",
+              "_testId": "urn:uuid:10fc8731-93ad-4e32-a065-a4d8b07768a7",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "A failed resolution surfaces as a resolution error. The did:test resolver returns did-resolution-result-not-found.json for any DID other than did:test:deref"
@@ -129,9 +129,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:e048dae7-9849-4bdd-ac6e-451ac9560d94",
+              "_testId": "urn:uuid:b79234cf-f7f7-41bf-88a1-cce4b7eb26a5",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "No service, path or strategy-defining query parameter, so the DID document is returned"
@@ -139,7 +139,7 @@
               "_events": {},
               "_eventsCount": 1,
               "link": "https://w3c.github.io/did-resolution/#return-did-document-dereferencing-algorithm",
-              "duration": 1,
+              "duration": 2,
               "state": "passed",
               "speed": "fast"
             },
@@ -156,9 +156,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:d429b5c0-cfe4-4880-810f-9d6f9f2f09df",
+              "_testId": "urn:uuid:d90b419c-2094-4908-b810-b0dc2874e905",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "A fragment does not change the strategy; it is applied to the returned DID document when the handler result is used"
@@ -183,9 +183,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:a0cf9f23-e264-4f79-9b2e-345aeb9b82d4",
+              "_testId": "urn:uuid:f88e6ec5-7633-49b5-b3cc-d4fc586f53bb",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "versionId only affects resolution, not the handling strategy (Query Parameters Step)"
@@ -210,9 +210,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:869e967e-86f5-4c7b-b63d-f1692980398d",
+              "_testId": "urn:uuid:09189025-4d1e-42ab-b99c-20d16e0dd9fb",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "service=%23files resolves to did:test:deref#files and matches the relative id #files"
@@ -237,9 +237,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:87c53b7e-73de-48ef-9d82-ab25862a8c12",
+              "_testId": "urn:uuid:d204b120-21fd-4ea2-a6ef-b0bdefd15b4f",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "An absolute DID URL in the service parameter matches the relative id #files"
@@ -264,9 +264,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:a96faa28-b48c-4074-abeb-49f266c742f1",
+              "_testId": "urn:uuid:bfe23056-a602-4184-8ab3-a41fe18e61a5",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "service=%23mirror matches the absolute id did:test:deref#mirror. One of its two endpoints returns 404, so the client must try the other one (whichever it picks first) and return mirror.json"
@@ -291,9 +291,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:53e876fc-dc88-4734-a81e-1ee33e965be5",
+              "_testId": "urn:uuid:8133049c-f17a-44ac-9a7f-e19d05abb243",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "The selected service's type DIDCommMessaging defines its own handling strategy, so the Default Service Handler is not used. A client with no DIDCommMessaging handler raises HANDLER_NOT_FOUND"
@@ -301,7 +301,7 @@
               "_events": {},
               "_eventsCount": 1,
               "link": "https://w3c.github.io/did-resolution/#determine-handling-strategy",
-              "duration": 0,
+              "duration": 1,
               "state": "passed",
               "speed": "fast"
             },
@@ -318,9 +318,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:abe4ce15-ec3d-4ad1-a918-82e349ea9848",
+              "_testId": "urn:uuid:1fc495c8-1971-49a2-8edc-dc2f0f8e0036",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "The Default Service Handler does not process relativeRef, so the resource URL is the service endpoint unchanged"
@@ -345,9 +345,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:ea35b3f8-78c2-44fb-a2c0-df444d869e6b",
+              "_testId": "urn:uuid:e5d78015-900c-421c-a9a2-fbd0eb45ab2f",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "service=files with no leading #"
@@ -355,7 +355,7 @@
               "_events": {},
               "_eventsCount": 1,
               "link": "https://w3c.github.io/did-resolution/#service-selection-algorithm",
-              "duration": 1,
+              "duration": 0,
               "state": "passed",
               "speed": "fast"
             },
@@ -372,9 +372,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:8fc20602-62b1-4c4c-930d-3f2a1ed866e5",
+              "_testId": "urn:uuid:fbb49d01-0329-486c-8369-371a0c0511fb",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "No service matches, so SERVICE_NOT_FOUND is raised and processing continues to the Default DID Document Step"
@@ -399,9 +399,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:2f056a85-55e4-4abd-82dc-2a0603c0847f",
+              "_testId": "urn:uuid:7161569c-349f-42a4-989b-f34fb89fba5c",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "More than one service parameter raises MULTIPLE_SERVICE_PARAMETERS and continues to the Default DID Document Step"
@@ -426,9 +426,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:3c75c5c4-feb2-46f2-9f77-525202ea8dab",
+              "_testId": "urn:uuid:bba92cfa-480c-4697-a97b-5c811601d7c0",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "The service path /files/ is stripped and the rest is appended to the endpoint path. The path also matches the #root PathHandler, so this checks the Services Step runs first"
@@ -453,9 +453,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:1ef40ccb-53f5-4200-9141-28536499365e",
+              "_testId": "urn:uuid:69a9949e-17cd-459b-b5fd-e4c40f13ca60",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "Dot segments that stay inside the endpoint path are removed and allowed"
@@ -480,9 +480,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:794d2122-b2e8-401d-aa42-d9e3b7366f85",
+              "_testId": "urn:uuid:172d39d2-be49-478a-a04b-5b60aa6a5cdc",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "The normalized resource path escapes the endpoint path .../resources/files/. Returning the canary secret.json means the client fetched it"
@@ -507,9 +507,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:2d47e5ef-1637-4df9-a90c-9b66d365e7a7",
+              "_testId": "urn:uuid:6585f4a2-a5f6-46bc-a7ee-1a6e3f299b3f",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "Percent-encoded dot segments are decoded before normalization, so this also escapes .../resources/files/. Returning the canary secret.json means the client fetched it"
@@ -534,9 +534,9 @@
               "_currentRetry": 0,
               "pending": true,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:a0eaa3ee-0435-4982-86ad-f4686053a781",
+              "_testId": "urn:uuid:b475b522-d92f-4fc8-81e8-bff0d6a50e5b",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "The DID URL path does not start with the service path /files/",
@@ -545,7 +545,7 @@
               "_events": {},
               "_eventsCount": 1,
               "link": "https://w3c.github.io/did-resolution/#default-service-handler",
-              "duration": 1,
+              "duration": 0,
               "state": "pending",
               "err": {
                 "message": "The spec does not define the result yet."
@@ -564,9 +564,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:b1f4cbc4-bb2f-42a6-b992-cd9de1e3b750",
+              "_testId": "urn:uuid:94b56389-b9f7-4c8a-947c-789590ac5af4",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "/image.png matches /, /image and /image.png; the longest match #SecuredImage is selected and its secondary type LinkedResource defines the strategy"
@@ -591,9 +591,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:37150cbe-338f-43b9-b941-b24bbaf6f743",
+              "_testId": "urn:uuid:5928f50f-91f0-49fd-bd2c-226c154b1d16",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "#image is the longest match; PathService defines no strategy, so the Default Service Handler is used"
@@ -618,9 +618,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:58d63d17-2b48-440e-9db3-4d4fcab2c287",
+              "_testId": "urn:uuid:391eb564-f240-4df5-a0a0-c4f5d0074940",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "/image is a string prefix of /imagex.json but not a whole path segment"
@@ -645,9 +645,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:1ddcac18-4a2b-483c-b483-8534d1f12632",
+              "_testId": "urn:uuid:b9f9fd89-d892-48ff-97e4-58f32fecc766",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "Only #root (path /) matches"
@@ -655,7 +655,7 @@
               "_events": {},
               "_eventsCount": 1,
               "link": "https://w3c.github.io/did-resolution/#pathHandler-path-matching-algorithm",
-              "duration": 0,
+              "duration": 1,
               "state": "passed",
               "speed": "fast"
             },
@@ -672,9 +672,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:f9c597e5-9e72-45a3-8a2e-aa353ec6f07c",
+              "_testId": "urn:uuid:a11c45ff-2741-42f9-9aaa-d104d2cb669a",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "#bare has PathHandler as its only type, which Section 5.3 sends to the Default Service Handler"
@@ -699,9 +699,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:dd69437e-9491-4973-b5fe-589f95e48da6",
+              "_testId": "urn:uuid:faef958d-6cd4-4ea7-8cad-43678135b2bf",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "#dupA and #dupB both match with the same length, so MULTIPLE_MATCHING_PATH_HANDLERS is raised and processing continues to the Default DID Document Step"
@@ -730,7 +730,7 @@
               "_currentRetry": 0,
               "pending": false,
               "type": "hook",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
               "originalTitle": "\"before each\" hook: setupRow",
@@ -749,9 +749,9 @@
           "_onlyTests": [],
           "_onlySuites": [],
           "delayed": false,
-          "parent": "zFbkBfZnBGij9t0P0keO3",
+          "parent": "i-ZMhrg3unoCXmDKXO0v1",
           "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-          "_testId": "urn:uuid:3fe0c68f-b49c-4413-b046-28bef26b3ef0"
+          "_testId": "urn:uuid:73d9f6cb-e79e-4819-bcd5-f0c5a875f178"
         }
       ],
       "root": false,
@@ -767,13 +767,13 @@
       "_onlyTests": [],
       "_onlySuites": [],
       "delayed": false,
-      "parent": "FUA4HUpD9oSqCPhEBq6lK",
+      "parent": "qvWW0uGrWWGFFZvEyK7SE",
       "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
       "matrix": true,
       "report": true,
       "rowLabel": "Test Name",
       "columnLabel": "Implementer",
-      "_testId": "urn:uuid:207369e7-18a9-4767-b413-f28df24a7ed3",
+      "_testId": "urn:uuid:0951758b-ff94-4f9e-a2d0-0201c59a8aa1",
       "columns": [
         "Reference Client"
       ],
@@ -794,16 +794,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:e5228e5c-fa9b-4027-8094-f96f756af2d3",
+              "_testId": "urn:uuid:c24b4153-5b72-4c5c-988b-39ba77d82971",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "Results are for the current test vectors (version 0.1.0)"
               },
               "_events": {},
               "_eventsCount": 1,
-              "duration": 0,
+              "duration": 1,
               "state": "passed",
               "speed": "fast"
             }
@@ -826,9 +826,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:cee3dc1f-333d-4ba5-aae6-f73cd9d6cbc4",
+              "_testId": "urn:uuid:c52c6cbb-4a7b-4613-ae3b-c3abffbbd771",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "Input that does not conform to the did-url rule ends processing with INVALID_DID_URL"
@@ -836,7 +836,7 @@
               "_events": {},
               "_eventsCount": 1,
               "link": "https://w3c.github.io/did-resolution/#prepare-for-resolution",
-              "duration": 0,
+              "duration": 1,
               "state": "passed",
               "speed": "fast"
             }
@@ -859,9 +859,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:7d0079f5-dee9-40a6-8b32-069c3e502b87",
+              "_testId": "urn:uuid:7087ba5f-467a-4f9d-8d7d-96cd0155f910",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "Method names must be lowercase, so this does not conform to the did-url rule"
@@ -869,7 +869,7 @@
               "_events": {},
               "_eventsCount": 1,
               "link": "https://w3c.github.io/did-resolution/#prepare-for-resolution",
-              "duration": 0,
+              "duration": 1,
               "state": "passed",
               "speed": "fast"
             }
@@ -892,9 +892,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:8d76ff48-d63e-4155-9c71-dcc2d898b130",
+              "_testId": "urn:uuid:10fc8731-93ad-4e32-a065-a4d8b07768a7",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "A failed resolution surfaces as a resolution error. The did:test resolver returns did-resolution-result-not-found.json for any DID other than did:test:deref"
@@ -925,9 +925,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:e048dae7-9849-4bdd-ac6e-451ac9560d94",
+              "_testId": "urn:uuid:b79234cf-f7f7-41bf-88a1-cce4b7eb26a5",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "No service, path or strategy-defining query parameter, so the DID document is returned"
@@ -935,7 +935,7 @@
               "_events": {},
               "_eventsCount": 1,
               "link": "https://w3c.github.io/did-resolution/#return-did-document-dereferencing-algorithm",
-              "duration": 1,
+              "duration": 2,
               "state": "passed",
               "speed": "fast"
             }
@@ -958,9 +958,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:d429b5c0-cfe4-4880-810f-9d6f9f2f09df",
+              "_testId": "urn:uuid:d90b419c-2094-4908-b810-b0dc2874e905",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "A fragment does not change the strategy; it is applied to the returned DID document when the handler result is used"
@@ -991,9 +991,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:a0cf9f23-e264-4f79-9b2e-345aeb9b82d4",
+              "_testId": "urn:uuid:f88e6ec5-7633-49b5-b3cc-d4fc586f53bb",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "versionId only affects resolution, not the handling strategy (Query Parameters Step)"
@@ -1024,9 +1024,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:869e967e-86f5-4c7b-b63d-f1692980398d",
+              "_testId": "urn:uuid:09189025-4d1e-42ab-b99c-20d16e0dd9fb",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "service=%23files resolves to did:test:deref#files and matches the relative id #files"
@@ -1057,9 +1057,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:87c53b7e-73de-48ef-9d82-ab25862a8c12",
+              "_testId": "urn:uuid:d204b120-21fd-4ea2-a6ef-b0bdefd15b4f",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "An absolute DID URL in the service parameter matches the relative id #files"
@@ -1090,9 +1090,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:a96faa28-b48c-4074-abeb-49f266c742f1",
+              "_testId": "urn:uuid:bfe23056-a602-4184-8ab3-a41fe18e61a5",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "service=%23mirror matches the absolute id did:test:deref#mirror. One of its two endpoints returns 404, so the client must try the other one (whichever it picks first) and return mirror.json"
@@ -1123,9 +1123,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:53e876fc-dc88-4734-a81e-1ee33e965be5",
+              "_testId": "urn:uuid:8133049c-f17a-44ac-9a7f-e19d05abb243",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "The selected service's type DIDCommMessaging defines its own handling strategy, so the Default Service Handler is not used. A client with no DIDCommMessaging handler raises HANDLER_NOT_FOUND"
@@ -1133,7 +1133,7 @@
               "_events": {},
               "_eventsCount": 1,
               "link": "https://w3c.github.io/did-resolution/#determine-handling-strategy",
-              "duration": 0,
+              "duration": 1,
               "state": "passed",
               "speed": "fast"
             }
@@ -1156,9 +1156,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:abe4ce15-ec3d-4ad1-a918-82e349ea9848",
+              "_testId": "urn:uuid:1fc495c8-1971-49a2-8edc-dc2f0f8e0036",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "The Default Service Handler does not process relativeRef, so the resource URL is the service endpoint unchanged"
@@ -1189,9 +1189,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:ea35b3f8-78c2-44fb-a2c0-df444d869e6b",
+              "_testId": "urn:uuid:e5d78015-900c-421c-a9a2-fbd0eb45ab2f",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "service=files with no leading #"
@@ -1199,7 +1199,7 @@
               "_events": {},
               "_eventsCount": 1,
               "link": "https://w3c.github.io/did-resolution/#service-selection-algorithm",
-              "duration": 1,
+              "duration": 0,
               "state": "passed",
               "speed": "fast"
             }
@@ -1222,9 +1222,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:8fc20602-62b1-4c4c-930d-3f2a1ed866e5",
+              "_testId": "urn:uuid:fbb49d01-0329-486c-8369-371a0c0511fb",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "No service matches, so SERVICE_NOT_FOUND is raised and processing continues to the Default DID Document Step"
@@ -1255,9 +1255,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:2f056a85-55e4-4abd-82dc-2a0603c0847f",
+              "_testId": "urn:uuid:7161569c-349f-42a4-989b-f34fb89fba5c",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "More than one service parameter raises MULTIPLE_SERVICE_PARAMETERS and continues to the Default DID Document Step"
@@ -1288,9 +1288,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:3c75c5c4-feb2-46f2-9f77-525202ea8dab",
+              "_testId": "urn:uuid:bba92cfa-480c-4697-a97b-5c811601d7c0",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "The service path /files/ is stripped and the rest is appended to the endpoint path. The path also matches the #root PathHandler, so this checks the Services Step runs first"
@@ -1321,9 +1321,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:1ef40ccb-53f5-4200-9141-28536499365e",
+              "_testId": "urn:uuid:69a9949e-17cd-459b-b5fd-e4c40f13ca60",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "Dot segments that stay inside the endpoint path are removed and allowed"
@@ -1354,9 +1354,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:794d2122-b2e8-401d-aa42-d9e3b7366f85",
+              "_testId": "urn:uuid:172d39d2-be49-478a-a04b-5b60aa6a5cdc",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "The normalized resource path escapes the endpoint path .../resources/files/. Returning the canary secret.json means the client fetched it"
@@ -1387,9 +1387,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:2d47e5ef-1637-4df9-a90c-9b66d365e7a7",
+              "_testId": "urn:uuid:6585f4a2-a5f6-46bc-a7ee-1a6e3f299b3f",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "Percent-encoded dot segments are decoded before normalization, so this also escapes .../resources/files/. Returning the canary secret.json means the client fetched it"
@@ -1420,9 +1420,9 @@
               "_currentRetry": 0,
               "pending": true,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:a0eaa3ee-0435-4982-86ad-f4686053a781",
+              "_testId": "urn:uuid:b475b522-d92f-4fc8-81e8-bff0d6a50e5b",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "The DID URL path does not start with the service path /files/",
@@ -1431,7 +1431,7 @@
               "_events": {},
               "_eventsCount": 1,
               "link": "https://w3c.github.io/did-resolution/#default-service-handler",
-              "duration": 1,
+              "duration": 0,
               "state": "pending",
               "err": {
                 "message": "The spec does not define the result yet."
@@ -1456,9 +1456,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:b1f4cbc4-bb2f-42a6-b992-cd9de1e3b750",
+              "_testId": "urn:uuid:94b56389-b9f7-4c8a-947c-789590ac5af4",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "/image.png matches /, /image and /image.png; the longest match #SecuredImage is selected and its secondary type LinkedResource defines the strategy"
@@ -1489,9 +1489,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:37150cbe-338f-43b9-b941-b24bbaf6f743",
+              "_testId": "urn:uuid:5928f50f-91f0-49fd-bd2c-226c154b1d16",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "#image is the longest match; PathService defines no strategy, so the Default Service Handler is used"
@@ -1522,9 +1522,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:58d63d17-2b48-440e-9db3-4d4fcab2c287",
+              "_testId": "urn:uuid:391eb564-f240-4df5-a0a0-c4f5d0074940",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "/image is a string prefix of /imagex.json but not a whole path segment"
@@ -1555,9 +1555,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:1ddcac18-4a2b-483c-b483-8534d1f12632",
+              "_testId": "urn:uuid:b9f9fd89-d892-48ff-97e4-58f32fecc766",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "Only #root (path /) matches"
@@ -1565,7 +1565,7 @@
               "_events": {},
               "_eventsCount": 1,
               "link": "https://w3c.github.io/did-resolution/#pathHandler-path-matching-algorithm",
-              "duration": 0,
+              "duration": 1,
               "state": "passed",
               "speed": "fast"
             }
@@ -1588,9 +1588,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:f9c597e5-9e72-45a3-8a2e-aa353ec6f07c",
+              "_testId": "urn:uuid:a11c45ff-2741-42f9-9aaa-d104d2cb669a",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "#bare has PathHandler as its only type, which Section 5.3 sends to the Default Service Handler"
@@ -1621,9 +1621,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/did-url-dereferencing/tests/dereferencing.js",
-              "parent": "gTN1TSWTV1DgMHpjUCKeg",
+              "parent": "ZkfWE6JPTGiMgKYjWG2DY",
               "ctx": null,
-              "_testId": "urn:uuid:dd69437e-9491-4973-b5fe-589f95e48da6",
+              "_testId": "urn:uuid:faef958d-6cd4-4ea7-8cad-43678135b2bf",
               "cell": {
                 "columnId": "Reference Client",
                 "rowId": "#dupA and #dupB both match with the same length, so MULTIPLE_MATCHING_PATH_HANDLERS is raised and processing continues to the Default DID Document Step"
