@@ -22,9 +22,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "C13ht-tTn-oGOVhJzjcvy",
+              "parent": "wQwCKRERBHv13NBGGS17n",
               "ctx": null,
-              "_testId": "urn:uuid:b56cef59-6708-4ab5-9ae5-d6f4683fabea",
+              "_testId": "urn:uuid:d2edec30-4c0e-4bff-bbc6-30302d11ff69",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "All HTTPS bindings MUST use TLS"
@@ -32,7 +32,7 @@
               "_events": {},
               "_eventsCount": 1,
               "link": "https://w3c.github.io/did-resolution/#bindings-https",
-              "duration": 0,
+              "duration": 1,
               "state": "passed",
               "speed": "fast"
             },
@@ -49,9 +49,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "C13ht-tTn-oGOVhJzjcvy",
+              "parent": "wQwCKRERBHv13NBGGS17n",
               "ctx": null,
-              "_testId": "urn:uuid:73bb163b-c673-4359-87ac-bbe9884b0828",
+              "_testId": "urn:uuid:fe9557ef-c9a1-484c-a281-bc61e4b29f13",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "All conforming DID resolvers MUST implement the GET version of the HTTPS binding"
@@ -63,12 +63,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 322,
+                "_idleStart": 307,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 629,
+              "duration": 849,
               "state": "passed",
               "speed": "slow"
             },
@@ -85,9 +85,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "C13ht-tTn-oGOVhJzjcvy",
+              "parent": "wQwCKRERBHv13NBGGS17n",
               "ctx": null,
-              "_testId": "urn:uuid:50183799-dba9-40ad-aa88-aa10b4904d2e",
+              "_testId": "urn:uuid:4a30226c-e03f-4350-950d-bf48f2890d5c",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "If Accept is application/did-resolution, HTTP body MUST contain a DID resolution result"
@@ -99,12 +99,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 935,
+                "_idleStart": 1139,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 3,
+              "duration": 2,
               "state": "passed",
               "speed": "fast"
             },
@@ -121,9 +121,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "C13ht-tTn-oGOVhJzjcvy",
+              "parent": "wQwCKRERBHv13NBGGS17n",
               "ctx": null,
-              "_testId": "urn:uuid:7741dfca-0d2f-4188-80fb-d00fa06fb2b7",
+              "_testId": "urn:uuid:34edeed2-90b0-4714-86f7-8c6d25c46134",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "If function is successful and returns a didDocument, HTTP response status code MUST be 200"
@@ -135,7 +135,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 938,
+                "_idleStart": 1141,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -157,9 +157,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "C13ht-tTn-oGOVhJzjcvy",
+              "parent": "wQwCKRERBHv13NBGGS17n",
               "ctx": null,
-              "_testId": "urn:uuid:c04d82aa-e462-4f9f-a456-be523c3dadb5",
+              "_testId": "urn:uuid:f672c221-3ff6-47e3-84d2-1713aa076ae7",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "HTTP response MUST contain a Content-Type header whose value MUST equal contentType in didResolutionMetadata"
@@ -171,12 +171,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 939,
+                "_idleStart": 1141,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 1,
+              "duration": 0,
               "state": "passed",
               "speed": "fast"
             },
@@ -193,9 +193,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "C13ht-tTn-oGOVhJzjcvy",
+              "parent": "wQwCKRERBHv13NBGGS17n",
               "ctx": null,
-              "_testId": "urn:uuid:413dc6ee-8ec0-45d4-aed8-f520732b32db",
+              "_testId": "urn:uuid:8d0b5c8a-a9d4-4704-a41c-6867743edf61",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "HTTP response body MUST contain the didDocument result of the DID resolution function"
@@ -207,7 +207,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 940,
+                "_idleStart": 1143,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -229,9 +229,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "C13ht-tTn-oGOVhJzjcvy",
+              "parent": "wQwCKRERBHv13NBGGS17n",
               "ctx": null,
-              "_testId": "urn:uuid:4f30d459-b948-4a3f-b9cf-85c86454c463",
+              "_testId": "urn:uuid:279274d9-5e01-479e-be70-a418caf995a5",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "If Accept is set to a DID representation media type, response body MUST contain only the didDocument (not the full resolution result)"
@@ -243,12 +243,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 941,
+                "_idleStart": 1144,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 336,
+              "duration": 338,
               "state": "passed",
               "speed": "slow"
             },
@@ -265,9 +265,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "C13ht-tTn-oGOVhJzjcvy",
+              "parent": "wQwCKRERBHv13NBGGS17n",
               "ctx": null,
-              "_testId": "urn:uuid:cfa91e45-c526-4b7a-a663-1d26b8fd9906",
+              "_testId": "urn:uuid:1ea95fa2-029b-4f1e-9792-dcc5c188dd97",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "GET binding: resolver MUST accept URL-encoded DIDs (required because clients MUST URL-encode when resolution options other than accept are provided)"
@@ -279,12 +279,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1277,
+                "_idleStart": 1482,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 315,
+              "duration": 355,
               "state": "passed",
               "speed": "slow"
             },
@@ -301,9 +301,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "C13ht-tTn-oGOVhJzjcvy",
+              "parent": "wQwCKRERBHv13NBGGS17n",
               "ctx": null,
-              "_testId": "urn:uuid:371fdb97-1686-4272-8a2e-00ceee37b3a1",
+              "_testId": "urn:uuid:4d00c2b6-8840-4b66-8cd1-39106e063855",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "INVALID_DID error MUST map to HTTP status 400 (input: \"not-a-did\")"
@@ -315,12 +315,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1593,
+                "_idleStart": 1838,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 313,
+              "duration": 341,
               "state": "passed",
               "speed": "slow"
             },
@@ -337,9 +337,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "C13ht-tTn-oGOVhJzjcvy",
+              "parent": "wQwCKRERBHv13NBGGS17n",
               "ctx": null,
-              "_testId": "urn:uuid:0ca7cc43-1f35-41b1-aa5d-36b41a8aef67",
+              "_testId": "urn:uuid:7d269211-00af-485d-bc58-834ad7e367ab",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "INVALID_DID error MUST map to HTTP status 400 (input: \"did:example\")"
@@ -351,12 +351,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1906,
+                "_idleStart": 2178,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 288,
+              "duration": 335,
               "state": "passed",
               "speed": "slow"
             },
@@ -373,9 +373,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "C13ht-tTn-oGOVhJzjcvy",
+              "parent": "wQwCKRERBHv13NBGGS17n",
               "ctx": null,
-              "_testId": "urn:uuid:0dcd7201-cb23-4813-bbbc-036217dcecb6",
+              "_testId": "urn:uuid:528c55d0-4d6c-42ad-b7f8-cf9f8eb449d5",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "METHOD_NOT_SUPPORTED error MUST map to HTTP status 501"
@@ -387,12 +387,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 2195,
+                "_idleStart": 2514,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 311,
+              "duration": 345,
               "state": "passed",
               "speed": "slow"
             }
@@ -413,7 +413,7 @@
               "_currentRetry": 0,
               "pending": false,
               "type": "hook",
-              "parent": "C13ht-tTn-oGOVhJzjcvy",
+              "parent": "wQwCKRERBHv13NBGGS17n",
               "ctx": null,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
               "originalTitle": "\"before each\" hook: setupRow",
@@ -432,9 +432,9 @@
           "_onlyTests": [],
           "_onlySuites": [],
           "delayed": false,
-          "parent": "OVsROoSZFE49gsK-pO5AE",
+          "parent": "BqzKRipbwNjCfcWUT-Jkr",
           "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-          "_testId": "urn:uuid:d6ca095b-1ac3-4a12-b5ba-2d03321b0024"
+          "_testId": "urn:uuid:e54bd458-33d0-4040-9a5e-8021c7a585a7"
         },
         {
           "title": "cheqd",
@@ -454,9 +454,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:9c466639-5a62-4212-b1a2-2fa7080bb2c7",
+              "_testId": "urn:uuid:4e8fbc3d-846f-4c50-9245-4d958ea17d51",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "All HTTPS bindings MUST use TLS"
@@ -481,9 +481,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:cd9af726-5e19-4810-973c-24eea40d85b6",
+              "_testId": "urn:uuid:003d5388-7796-4b05-90fc-2fa7b961b609",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "All conforming DID resolvers MUST implement the GET version of the HTTPS binding"
@@ -495,12 +495,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 2507,
+                "_idleStart": 2860,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 367,
+              "duration": 541,
               "state": "failed",
               "err": {
                 "message": "expected false to be true",
@@ -526,9 +526,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:516fb55d-c458-40bf-9798-5a0e3eeabc4d",
+              "_testId": "urn:uuid:8b48bf87-23f2-4131-812e-1b0c8e48cf95",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If Accept is application/did-resolution, HTTP body MUST contain a DID resolution result"
@@ -540,7 +540,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 2875,
+                "_idleStart": 3401,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -571,9 +571,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:856c91e1-805a-4e44-9ea1-2153e285b4e3",
+              "_testId": "urn:uuid:3851335e-ffdd-4cab-8dd5-96455a2754b0",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If function is successful and returns a didDocument, HTTP response status code MUST be 200"
@@ -585,12 +585,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 2876,
+                "_idleStart": 3401,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 1,
+              "duration": 0,
               "state": "failed",
               "err": {
                 "message": "expected 406 to equal 200",
@@ -616,9 +616,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:4294e38c-03b0-42d4-8554-9cd3d365d688",
+              "_testId": "urn:uuid:95f058e1-696c-493d-9c73-2dfcb1d23f73",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "HTTP response MUST contain a Content-Type header whose value MUST equal contentType in didResolutionMetadata"
@@ -630,7 +630,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 2876,
+                "_idleStart": 3402,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -661,9 +661,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:07b5231a-886f-4e9b-88dd-3652fa2e3621",
+              "_testId": "urn:uuid:957bc59d-8df5-4d47-9452-c24baa14602a",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "HTTP response body MUST contain the didDocument result of the DID resolution function"
@@ -675,7 +675,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 2876,
+                "_idleStart": 3402,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -706,9 +706,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:4ed580ee-971b-40e1-9caa-ec4f8896f6dd",
+              "_testId": "urn:uuid:014d76f4-5143-4ae9-8440-22064a0bafbe",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If Accept is set to a DID representation media type, response body MUST contain only the didDocument (not the full resolution result)"
@@ -720,12 +720,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 2877,
+                "_idleStart": 3403,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 963,
+              "duration": 1318,
               "state": "passed",
               "speed": "slow"
             },
@@ -742,9 +742,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:54a4a4ce-b72f-4745-a862-21a80646bff6",
+              "_testId": "urn:uuid:0fc5cd30-f444-4d59-a47f-d423ac243686",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "GET binding: resolver MUST accept URL-encoded DIDs (required because clients MUST URL-encode when resolution options other than accept are provided)"
@@ -756,12 +756,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 3841,
+                "_idleStart": 4722,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 306,
+              "duration": 458,
               "state": "failed",
               "err": {
                 "message": "expected false to be true",
@@ -787,9 +787,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:f32f3fcd-20e0-41f5-83f7-aa12abe33459",
+              "_testId": "urn:uuid:c7dd6081-4358-4f9e-b581-03774c3ef639",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "All conforming DID resolvers MUST implement the GET version of the HTTPS binding"
@@ -801,12 +801,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 4147,
+                "_idleStart": 5180,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 280,
+              "duration": 490,
               "state": "failed",
               "err": {
                 "message": "expected false to be true",
@@ -832,9 +832,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:5efc79e4-76aa-4092-b790-f709fa14a8b4",
+              "_testId": "urn:uuid:8f60e439-53a6-4a89-accb-2cd1cf25b093",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If Accept is application/did-resolution, HTTP body MUST contain a DID resolution result"
@@ -846,7 +846,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 4427,
+                "_idleStart": 5671,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -877,9 +877,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:756e63e6-c3e0-47a9-b244-93b395672408",
+              "_testId": "urn:uuid:0e27775c-fe7a-4df2-b11b-b7b9e0684bee",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If function is successful and returns a didDocument, HTTP response status code MUST be 200"
@@ -891,7 +891,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 4428,
+                "_idleStart": 5671,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -922,9 +922,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:492c1a49-a0af-4be5-9a99-96d133b031ae",
+              "_testId": "urn:uuid:e9e317f4-ede7-444a-96dc-a6dda666042a",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "HTTP response MUST contain a Content-Type header whose value MUST equal contentType in didResolutionMetadata"
@@ -936,7 +936,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 4428,
+                "_idleStart": 5672,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -967,9 +967,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:a8a5a173-f2fc-4b88-86ab-b92f1693fbc8",
+              "_testId": "urn:uuid:5a6e7006-e699-4fcd-aae7-a9039629df84",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "HTTP response body MUST contain the didDocument result of the DID resolution function"
@@ -981,7 +981,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 4429,
+                "_idleStart": 5672,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -1012,9 +1012,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:45c8d6f1-f8af-4e19-a919-20df15e0def9",
+              "_testId": "urn:uuid:b060764a-8efe-42c8-bf44-f330d2d48732",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If Accept is set to a DID representation media type, response body MUST contain only the didDocument (not the full resolution result)"
@@ -1026,12 +1026,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 4430,
+                "_idleStart": 5673,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 325,
+              "duration": 473,
               "state": "passed",
               "speed": "slow"
             },
@@ -1048,9 +1048,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:e166db71-5602-40de-9b14-f4839af1bff3",
+              "_testId": "urn:uuid:7c8dd939-c4fb-435d-9e72-438771619ce9",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "GET binding: resolver MUST accept URL-encoded DIDs (required because clients MUST URL-encode when resolution options other than accept are provided)"
@@ -1062,12 +1062,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 4755,
+                "_idleStart": 6145,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 288,
+              "duration": 502,
               "state": "failed",
               "err": {
                 "message": "expected false to be true",
@@ -1093,9 +1093,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:967a460b-5506-4d04-9301-96b9262cc2e1",
+              "_testId": "urn:uuid:bd91262f-d096-4fe7-8d8b-7b6b0d123d79",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "INVALID_DID error MUST map to HTTP status 400 (input: \"not-a-did\")"
@@ -1107,12 +1107,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5043,
+                "_idleStart": 6648,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 280,
+              "duration": 481,
               "state": "failed",
               "err": {
                 "message": "expected 406 to equal 400",
@@ -1138,9 +1138,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:b87fc4d2-5f5e-4af6-a784-78d0af29dc9b",
+              "_testId": "urn:uuid:93433e29-b56b-406f-8edb-0d4b9edfccf9",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "INVALID_DID error MUST map to HTTP status 400 (input: \"did:example\")"
@@ -1152,12 +1152,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5325,
+                "_idleStart": 7130,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 281,
+              "duration": 474,
               "state": "failed",
               "err": {
                 "message": "expected 406 to equal 400",
@@ -1183,9 +1183,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:f2b012df-5335-41c2-acbe-8e6828e54f52",
+              "_testId": "urn:uuid:b2d2c4e9-c8f3-4fd7-b528-83a9eff2bd38",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "METHOD_NOT_SUPPORTED error MUST map to HTTP status 501"
@@ -1197,12 +1197,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5606,
+                "_idleStart": 7604,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 272,
+              "duration": 449,
               "state": "failed",
               "err": {
                 "message": "expected 406 to equal 501",
@@ -1228,9 +1228,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:4f08f1e0-3a52-47f3-826b-90a9f31b3a4c",
+              "_testId": "urn:uuid:b980cbc8-56a2-4bad-8cd6-5c4b8b657dc4",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "NOT_FOUND error MUST map to HTTP status 404"
@@ -1242,12 +1242,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5878,
+                "_idleStart": 8053,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 261,
+              "duration": 493,
               "state": "failed",
               "err": {
                 "message": "expected 406 to equal 404",
@@ -1273,9 +1273,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:b994cb3b-5a5e-4f0a-92e1-1f25dd8b1371",
+              "_testId": "urn:uuid:193e2191-4e3d-4358-bfb2-3afe539cb853",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "NOT_FOUND error MUST map to HTTP status 404"
@@ -1287,12 +1287,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6140,
+                "_idleStart": 8547,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 278,
+              "duration": 448,
               "state": "failed",
               "err": {
                 "message": "expected 406 to equal 404",
@@ -1318,9 +1318,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:28fbe839-b047-4d03-bb17-38178e2b3e29",
+              "_testId": "urn:uuid:50b06841-cd90-4d2e-a6b4-71beba588c16",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If deactivated metadata property is true, HTTP response status MUST be 410"
@@ -1332,12 +1332,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6419,
+                "_idleStart": 8996,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 289,
+              "duration": 410,
               "state": "failed",
               "err": {
                 "message": "expected 406 to equal 410",
@@ -1367,7 +1367,7 @@
               "_currentRetry": 0,
               "pending": false,
               "type": "hook",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
               "originalTitle": "\"before each\" hook: setupRow",
@@ -1386,9 +1386,9 @@
           "_onlyTests": [],
           "_onlySuites": [],
           "delayed": false,
-          "parent": "OVsROoSZFE49gsK-pO5AE",
+          "parent": "BqzKRipbwNjCfcWUT-Jkr",
           "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-          "_testId": "urn:uuid:2b95693d-0e59-4f3b-9598-85883b35c1cf"
+          "_testId": "urn:uuid:50fecdbb-5dd0-45cc-be04-13789140d396"
         },
         {
           "title": "iden3",
@@ -1408,9 +1408,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "Ew_P1QcwacMz0pYtm0-rl",
+              "parent": "5g20sAl6ho1fKkgGUmJzC",
               "ctx": null,
-              "_testId": "urn:uuid:265eb718-e3e0-4e96-b6b5-626ba1be7e53",
+              "_testId": "urn:uuid:c212e71d-e211-46f2-aab5-88cd2276bed8",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "All HTTPS bindings MUST use TLS"
@@ -1435,9 +1435,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "Ew_P1QcwacMz0pYtm0-rl",
+              "parent": "5g20sAl6ho1fKkgGUmJzC",
               "ctx": null,
-              "_testId": "urn:uuid:23a12ead-59d3-48e5-8354-58c0d4fec674",
+              "_testId": "urn:uuid:68f1a442-a56b-45e7-9e9f-fa714a6d1c0f",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "All conforming DID resolvers MUST implement the GET version of the HTTPS binding"
@@ -1449,12 +1449,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6710,
+                "_idleStart": 9406,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 598,
+              "duration": 900,
               "state": "passed",
               "speed": "slow"
             },
@@ -1471,9 +1471,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "Ew_P1QcwacMz0pYtm0-rl",
+              "parent": "5g20sAl6ho1fKkgGUmJzC",
               "ctx": null,
-              "_testId": "urn:uuid:8edf478d-891c-4587-ac18-f06fadc9a7e0",
+              "_testId": "urn:uuid:4a039ec2-20af-4fa9-81af-1e58a8170f19",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "If Accept is application/did-resolution, HTTP body MUST contain a DID resolution result"
@@ -1485,12 +1485,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 7308,
+                "_idleStart": 10306,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 1,
+              "duration": 0,
               "state": "passed",
               "speed": "fast"
             },
@@ -1507,9 +1507,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "Ew_P1QcwacMz0pYtm0-rl",
+              "parent": "5g20sAl6ho1fKkgGUmJzC",
               "ctx": null,
-              "_testId": "urn:uuid:d59c0489-4460-4e32-9482-ae3ff86cb0dd",
+              "_testId": "urn:uuid:4f81427c-2d30-45b8-bf6a-a9329ce1e678",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "If function is successful and returns a didDocument, HTTP response status code MUST be 200"
@@ -1521,7 +1521,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 7308,
+                "_idleStart": 10306,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -1543,9 +1543,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "Ew_P1QcwacMz0pYtm0-rl",
+              "parent": "5g20sAl6ho1fKkgGUmJzC",
               "ctx": null,
-              "_testId": "urn:uuid:c1bb2882-dc5c-4722-a1ac-9793a04f2bf6",
+              "_testId": "urn:uuid:21a018c7-d337-4392-adaa-949926a5bcd8",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "HTTP response MUST contain a Content-Type header whose value MUST equal contentType in didResolutionMetadata"
@@ -1557,12 +1557,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 7309,
+                "_idleStart": 10307,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 1,
+              "duration": 0,
               "state": "passed",
               "speed": "fast"
             },
@@ -1579,9 +1579,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "Ew_P1QcwacMz0pYtm0-rl",
+              "parent": "5g20sAl6ho1fKkgGUmJzC",
               "ctx": null,
-              "_testId": "urn:uuid:7124f8cb-ca09-4396-a032-4b5859df5fef",
+              "_testId": "urn:uuid:374a8fb6-cb29-419f-be7e-3ef9343b840d",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "HTTP response body MUST contain the didDocument result of the DID resolution function"
@@ -1593,7 +1593,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 7309,
+                "_idleStart": 10307,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -1615,9 +1615,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "Ew_P1QcwacMz0pYtm0-rl",
+              "parent": "5g20sAl6ho1fKkgGUmJzC",
               "ctx": null,
-              "_testId": "urn:uuid:127110aa-a560-462b-b18c-a87befdec6a9",
+              "_testId": "urn:uuid:ac66a8ad-018b-4735-93c1-0dcd15084c71",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "If Accept is set to a DID representation media type, response body MUST contain only the didDocument (not the full resolution result)"
@@ -1629,12 +1629,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 7310,
+                "_idleStart": 10308,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 396,
+              "duration": 473,
               "state": "passed",
               "speed": "slow"
             },
@@ -1651,9 +1651,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "Ew_P1QcwacMz0pYtm0-rl",
+              "parent": "5g20sAl6ho1fKkgGUmJzC",
               "ctx": null,
-              "_testId": "urn:uuid:8d176109-848a-44c4-a9f2-d87e23201993",
+              "_testId": "urn:uuid:ab66d0b7-3a35-4271-aa57-f7905170ad93",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "GET binding: resolver MUST accept URL-encoded DIDs (required because clients MUST URL-encode when resolution options other than accept are provided)"
@@ -1665,12 +1665,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 7706,
+                "_idleStart": 10780,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 305,
+              "duration": 337,
               "state": "passed",
               "speed": "slow"
             },
@@ -1687,9 +1687,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "Ew_P1QcwacMz0pYtm0-rl",
+              "parent": "5g20sAl6ho1fKkgGUmJzC",
               "ctx": null,
-              "_testId": "urn:uuid:c12257c9-d152-4e76-8dfe-b5fb7cef4286",
+              "_testId": "urn:uuid:1703278a-6f2b-42b1-b4c4-d7ea69f03067",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "INVALID_DID error MUST map to HTTP status 400 (input: \"not-a-did\")"
@@ -1701,12 +1701,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8010,
+                "_idleStart": 11118,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 115,
+              "duration": 190,
               "state": "passed",
               "speed": "slow"
             },
@@ -1723,9 +1723,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "Ew_P1QcwacMz0pYtm0-rl",
+              "parent": "5g20sAl6ho1fKkgGUmJzC",
               "ctx": null,
-              "_testId": "urn:uuid:0265f84a-a0da-4cd5-b1da-afdf76935fc3",
+              "_testId": "urn:uuid:132a28be-1a06-4f5a-9c08-0c0a5fba4dc2",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "INVALID_DID error MUST map to HTTP status 400 (input: \"did:example\")"
@@ -1737,12 +1737,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8126,
+                "_idleStart": 11308,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 113,
+              "duration": 191,
               "state": "passed",
               "speed": "slow"
             },
@@ -1759,9 +1759,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "Ew_P1QcwacMz0pYtm0-rl",
+              "parent": "5g20sAl6ho1fKkgGUmJzC",
               "ctx": null,
-              "_testId": "urn:uuid:f26e0164-0f10-42ad-9c2c-6c214d27a171",
+              "_testId": "urn:uuid:34add137-dec0-4e45-972d-a3c3a33e1dba",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "METHOD_NOT_SUPPORTED error MUST map to HTTP status 501"
@@ -1773,12 +1773,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8240,
+                "_idleStart": 11499,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 102,
+              "duration": 193,
               "state": "passed",
               "speed": "slow"
             },
@@ -1795,9 +1795,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "Ew_P1QcwacMz0pYtm0-rl",
+              "parent": "5g20sAl6ho1fKkgGUmJzC",
               "ctx": null,
-              "_testId": "urn:uuid:46d657ee-9db4-488e-bf20-402523bf5f24",
+              "_testId": "urn:uuid:7607469c-0e11-4de4-8898-37999273372e",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "NOT_FOUND error MUST map to HTTP status 404"
@@ -1809,12 +1809,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8343,
+                "_idleStart": 11692,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 148,
+              "duration": 221,
               "state": "passed",
               "speed": "slow"
             }
@@ -1835,7 +1835,7 @@
               "_currentRetry": 0,
               "pending": false,
               "type": "hook",
-              "parent": "Ew_P1QcwacMz0pYtm0-rl",
+              "parent": "5g20sAl6ho1fKkgGUmJzC",
               "ctx": null,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
               "originalTitle": "\"before each\" hook: setupRow",
@@ -1854,9 +1854,9 @@
           "_onlyTests": [],
           "_onlySuites": [],
           "delayed": false,
-          "parent": "OVsROoSZFE49gsK-pO5AE",
+          "parent": "BqzKRipbwNjCfcWUT-Jkr",
           "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-          "_testId": "urn:uuid:a4396732-f752-4005-819f-da4844e8d874"
+          "_testId": "urn:uuid:6a38f052-14c2-486c-8943-cae3f41d00d4"
         }
       ],
       "root": false,
@@ -1872,13 +1872,13 @@
       "_onlyTests": [],
       "_onlySuites": [],
       "delayed": false,
-      "parent": "F5XrRffTFHYqrKG6_B8eM",
+      "parent": "khhumMVuU8cMznM4FndIy",
       "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
       "matrix": true,
       "report": true,
       "rowLabel": "Test Name",
       "columnLabel": "Implementer",
-      "_testId": "urn:uuid:96d376d7-5d08-45c3-b8ed-7271cf9d4dea",
+      "_testId": "urn:uuid:90c4c610-70a6-4182-8c76-8bc1940826f3",
       "columns": [
         "DIF",
         "cheqd",
@@ -1902,9 +1902,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "C13ht-tTn-oGOVhJzjcvy",
+              "parent": "wQwCKRERBHv13NBGGS17n",
               "ctx": null,
-              "_testId": "urn:uuid:b56cef59-6708-4ab5-9ae5-d6f4683fabea",
+              "_testId": "urn:uuid:d2edec30-4c0e-4bff-bbc6-30302d11ff69",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "All HTTPS bindings MUST use TLS"
@@ -1912,7 +1912,7 @@
               "_events": {},
               "_eventsCount": 1,
               "link": "https://w3c.github.io/did-resolution/#bindings-https",
-              "duration": 0,
+              "duration": 1,
               "state": "passed",
               "speed": "fast"
             },
@@ -1929,9 +1929,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:9c466639-5a62-4212-b1a2-2fa7080bb2c7",
+              "_testId": "urn:uuid:4e8fbc3d-846f-4c50-9245-4d958ea17d51",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "All HTTPS bindings MUST use TLS"
@@ -1956,9 +1956,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "Ew_P1QcwacMz0pYtm0-rl",
+              "parent": "5g20sAl6ho1fKkgGUmJzC",
               "ctx": null,
-              "_testId": "urn:uuid:265eb718-e3e0-4e96-b6b5-626ba1be7e53",
+              "_testId": "urn:uuid:c212e71d-e211-46f2-aab5-88cd2276bed8",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "All HTTPS bindings MUST use TLS"
@@ -1989,9 +1989,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "C13ht-tTn-oGOVhJzjcvy",
+              "parent": "wQwCKRERBHv13NBGGS17n",
               "ctx": null,
-              "_testId": "urn:uuid:73bb163b-c673-4359-87ac-bbe9884b0828",
+              "_testId": "urn:uuid:fe9557ef-c9a1-484c-a281-bc61e4b29f13",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "All conforming DID resolvers MUST implement the GET version of the HTTPS binding"
@@ -2003,12 +2003,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 322,
+                "_idleStart": 307,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 629,
+              "duration": 849,
               "state": "passed",
               "speed": "slow"
             },
@@ -2025,9 +2025,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:f32f3fcd-20e0-41f5-83f7-aa12abe33459",
+              "_testId": "urn:uuid:c7dd6081-4358-4f9e-b581-03774c3ef639",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "All conforming DID resolvers MUST implement the GET version of the HTTPS binding"
@@ -2039,12 +2039,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 4147,
+                "_idleStart": 5180,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 280,
+              "duration": 490,
               "state": "failed",
               "err": {
                 "message": "expected false to be true",
@@ -2070,9 +2070,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "Ew_P1QcwacMz0pYtm0-rl",
+              "parent": "5g20sAl6ho1fKkgGUmJzC",
               "ctx": null,
-              "_testId": "urn:uuid:23a12ead-59d3-48e5-8354-58c0d4fec674",
+              "_testId": "urn:uuid:68f1a442-a56b-45e7-9e9f-fa714a6d1c0f",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "All conforming DID resolvers MUST implement the GET version of the HTTPS binding"
@@ -2084,12 +2084,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6710,
+                "_idleStart": 9406,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 598,
+              "duration": 900,
               "state": "passed",
               "speed": "slow"
             }
@@ -2112,9 +2112,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "C13ht-tTn-oGOVhJzjcvy",
+              "parent": "wQwCKRERBHv13NBGGS17n",
               "ctx": null,
-              "_testId": "urn:uuid:50183799-dba9-40ad-aa88-aa10b4904d2e",
+              "_testId": "urn:uuid:4a30226c-e03f-4350-950d-bf48f2890d5c",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "If Accept is application/did-resolution, HTTP body MUST contain a DID resolution result"
@@ -2126,12 +2126,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 935,
+                "_idleStart": 1139,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 3,
+              "duration": 2,
               "state": "passed",
               "speed": "fast"
             },
@@ -2148,9 +2148,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:5efc79e4-76aa-4092-b790-f709fa14a8b4",
+              "_testId": "urn:uuid:8f60e439-53a6-4a89-accb-2cd1cf25b093",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If Accept is application/did-resolution, HTTP body MUST contain a DID resolution result"
@@ -2162,7 +2162,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 4427,
+                "_idleStart": 5671,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -2193,9 +2193,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "Ew_P1QcwacMz0pYtm0-rl",
+              "parent": "5g20sAl6ho1fKkgGUmJzC",
               "ctx": null,
-              "_testId": "urn:uuid:8edf478d-891c-4587-ac18-f06fadc9a7e0",
+              "_testId": "urn:uuid:4a039ec2-20af-4fa9-81af-1e58a8170f19",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "If Accept is application/did-resolution, HTTP body MUST contain a DID resolution result"
@@ -2207,12 +2207,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 7308,
+                "_idleStart": 10306,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 1,
+              "duration": 0,
               "state": "passed",
               "speed": "fast"
             }
@@ -2235,9 +2235,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "C13ht-tTn-oGOVhJzjcvy",
+              "parent": "wQwCKRERBHv13NBGGS17n",
               "ctx": null,
-              "_testId": "urn:uuid:7741dfca-0d2f-4188-80fb-d00fa06fb2b7",
+              "_testId": "urn:uuid:34edeed2-90b0-4714-86f7-8c6d25c46134",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "If function is successful and returns a didDocument, HTTP response status code MUST be 200"
@@ -2249,7 +2249,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 938,
+                "_idleStart": 1141,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -2271,9 +2271,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:756e63e6-c3e0-47a9-b244-93b395672408",
+              "_testId": "urn:uuid:0e27775c-fe7a-4df2-b11b-b7b9e0684bee",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If function is successful and returns a didDocument, HTTP response status code MUST be 200"
@@ -2285,7 +2285,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 4428,
+                "_idleStart": 5671,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -2316,9 +2316,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "Ew_P1QcwacMz0pYtm0-rl",
+              "parent": "5g20sAl6ho1fKkgGUmJzC",
               "ctx": null,
-              "_testId": "urn:uuid:d59c0489-4460-4e32-9482-ae3ff86cb0dd",
+              "_testId": "urn:uuid:4f81427c-2d30-45b8-bf6a-a9329ce1e678",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "If function is successful and returns a didDocument, HTTP response status code MUST be 200"
@@ -2330,7 +2330,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 7308,
+                "_idleStart": 10306,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -2358,9 +2358,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "C13ht-tTn-oGOVhJzjcvy",
+              "parent": "wQwCKRERBHv13NBGGS17n",
               "ctx": null,
-              "_testId": "urn:uuid:c04d82aa-e462-4f9f-a456-be523c3dadb5",
+              "_testId": "urn:uuid:f672c221-3ff6-47e3-84d2-1713aa076ae7",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "HTTP response MUST contain a Content-Type header whose value MUST equal contentType in didResolutionMetadata"
@@ -2372,12 +2372,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 939,
+                "_idleStart": 1141,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 1,
+              "duration": 0,
               "state": "passed",
               "speed": "fast"
             },
@@ -2394,9 +2394,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:492c1a49-a0af-4be5-9a99-96d133b031ae",
+              "_testId": "urn:uuid:e9e317f4-ede7-444a-96dc-a6dda666042a",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "HTTP response MUST contain a Content-Type header whose value MUST equal contentType in didResolutionMetadata"
@@ -2408,7 +2408,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 4428,
+                "_idleStart": 5672,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -2439,9 +2439,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "Ew_P1QcwacMz0pYtm0-rl",
+              "parent": "5g20sAl6ho1fKkgGUmJzC",
               "ctx": null,
-              "_testId": "urn:uuid:c1bb2882-dc5c-4722-a1ac-9793a04f2bf6",
+              "_testId": "urn:uuid:21a018c7-d337-4392-adaa-949926a5bcd8",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "HTTP response MUST contain a Content-Type header whose value MUST equal contentType in didResolutionMetadata"
@@ -2453,12 +2453,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 7309,
+                "_idleStart": 10307,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 1,
+              "duration": 0,
               "state": "passed",
               "speed": "fast"
             }
@@ -2481,9 +2481,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "C13ht-tTn-oGOVhJzjcvy",
+              "parent": "wQwCKRERBHv13NBGGS17n",
               "ctx": null,
-              "_testId": "urn:uuid:413dc6ee-8ec0-45d4-aed8-f520732b32db",
+              "_testId": "urn:uuid:8d0b5c8a-a9d4-4704-a41c-6867743edf61",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "HTTP response body MUST contain the didDocument result of the DID resolution function"
@@ -2495,7 +2495,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 940,
+                "_idleStart": 1143,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -2517,9 +2517,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:a8a5a173-f2fc-4b88-86ab-b92f1693fbc8",
+              "_testId": "urn:uuid:5a6e7006-e699-4fcd-aae7-a9039629df84",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "HTTP response body MUST contain the didDocument result of the DID resolution function"
@@ -2531,7 +2531,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 4429,
+                "_idleStart": 5672,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -2562,9 +2562,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "Ew_P1QcwacMz0pYtm0-rl",
+              "parent": "5g20sAl6ho1fKkgGUmJzC",
               "ctx": null,
-              "_testId": "urn:uuid:7124f8cb-ca09-4396-a032-4b5859df5fef",
+              "_testId": "urn:uuid:374a8fb6-cb29-419f-be7e-3ef9343b840d",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "HTTP response body MUST contain the didDocument result of the DID resolution function"
@@ -2576,7 +2576,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 7309,
+                "_idleStart": 10307,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -2604,9 +2604,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "C13ht-tTn-oGOVhJzjcvy",
+              "parent": "wQwCKRERBHv13NBGGS17n",
               "ctx": null,
-              "_testId": "urn:uuid:4f30d459-b948-4a3f-b9cf-85c86454c463",
+              "_testId": "urn:uuid:279274d9-5e01-479e-be70-a418caf995a5",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "If Accept is set to a DID representation media type, response body MUST contain only the didDocument (not the full resolution result)"
@@ -2618,12 +2618,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 941,
+                "_idleStart": 1144,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 336,
+              "duration": 338,
               "state": "passed",
               "speed": "slow"
             },
@@ -2640,9 +2640,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:45c8d6f1-f8af-4e19-a919-20df15e0def9",
+              "_testId": "urn:uuid:b060764a-8efe-42c8-bf44-f330d2d48732",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If Accept is set to a DID representation media type, response body MUST contain only the didDocument (not the full resolution result)"
@@ -2654,12 +2654,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 4430,
+                "_idleStart": 5673,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 325,
+              "duration": 473,
               "state": "passed",
               "speed": "slow"
             },
@@ -2676,9 +2676,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "Ew_P1QcwacMz0pYtm0-rl",
+              "parent": "5g20sAl6ho1fKkgGUmJzC",
               "ctx": null,
-              "_testId": "urn:uuid:127110aa-a560-462b-b18c-a87befdec6a9",
+              "_testId": "urn:uuid:ac66a8ad-018b-4735-93c1-0dcd15084c71",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "If Accept is set to a DID representation media type, response body MUST contain only the didDocument (not the full resolution result)"
@@ -2690,12 +2690,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 7310,
+                "_idleStart": 10308,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 396,
+              "duration": 473,
               "state": "passed",
               "speed": "slow"
             }
@@ -2718,9 +2718,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "C13ht-tTn-oGOVhJzjcvy",
+              "parent": "wQwCKRERBHv13NBGGS17n",
               "ctx": null,
-              "_testId": "urn:uuid:cfa91e45-c526-4b7a-a663-1d26b8fd9906",
+              "_testId": "urn:uuid:1ea95fa2-029b-4f1e-9792-dcc5c188dd97",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "GET binding: resolver MUST accept URL-encoded DIDs (required because clients MUST URL-encode when resolution options other than accept are provided)"
@@ -2732,12 +2732,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1277,
+                "_idleStart": 1482,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 315,
+              "duration": 355,
               "state": "passed",
               "speed": "slow"
             },
@@ -2754,9 +2754,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:e166db71-5602-40de-9b14-f4839af1bff3",
+              "_testId": "urn:uuid:7c8dd939-c4fb-435d-9e72-438771619ce9",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "GET binding: resolver MUST accept URL-encoded DIDs (required because clients MUST URL-encode when resolution options other than accept are provided)"
@@ -2768,12 +2768,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 4755,
+                "_idleStart": 6145,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 288,
+              "duration": 502,
               "state": "failed",
               "err": {
                 "message": "expected false to be true",
@@ -2799,9 +2799,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "Ew_P1QcwacMz0pYtm0-rl",
+              "parent": "5g20sAl6ho1fKkgGUmJzC",
               "ctx": null,
-              "_testId": "urn:uuid:8d176109-848a-44c4-a9f2-d87e23201993",
+              "_testId": "urn:uuid:ab66d0b7-3a35-4271-aa57-f7905170ad93",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "GET binding: resolver MUST accept URL-encoded DIDs (required because clients MUST URL-encode when resolution options other than accept are provided)"
@@ -2813,12 +2813,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 7706,
+                "_idleStart": 10780,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 305,
+              "duration": 337,
               "state": "passed",
               "speed": "slow"
             }
@@ -2841,9 +2841,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "C13ht-tTn-oGOVhJzjcvy",
+              "parent": "wQwCKRERBHv13NBGGS17n",
               "ctx": null,
-              "_testId": "urn:uuid:371fdb97-1686-4272-8a2e-00ceee37b3a1",
+              "_testId": "urn:uuid:4d00c2b6-8840-4b66-8cd1-39106e063855",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "INVALID_DID error MUST map to HTTP status 400 (input: \"not-a-did\")"
@@ -2855,12 +2855,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1593,
+                "_idleStart": 1838,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 313,
+              "duration": 341,
               "state": "passed",
               "speed": "slow"
             },
@@ -2877,9 +2877,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:967a460b-5506-4d04-9301-96b9262cc2e1",
+              "_testId": "urn:uuid:bd91262f-d096-4fe7-8d8b-7b6b0d123d79",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "INVALID_DID error MUST map to HTTP status 400 (input: \"not-a-did\")"
@@ -2891,12 +2891,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5043,
+                "_idleStart": 6648,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 280,
+              "duration": 481,
               "state": "failed",
               "err": {
                 "message": "expected 406 to equal 400",
@@ -2922,9 +2922,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "Ew_P1QcwacMz0pYtm0-rl",
+              "parent": "5g20sAl6ho1fKkgGUmJzC",
               "ctx": null,
-              "_testId": "urn:uuid:c12257c9-d152-4e76-8dfe-b5fb7cef4286",
+              "_testId": "urn:uuid:1703278a-6f2b-42b1-b4c4-d7ea69f03067",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "INVALID_DID error MUST map to HTTP status 400 (input: \"not-a-did\")"
@@ -2936,12 +2936,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8010,
+                "_idleStart": 11118,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 115,
+              "duration": 190,
               "state": "passed",
               "speed": "slow"
             }
@@ -2964,9 +2964,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "C13ht-tTn-oGOVhJzjcvy",
+              "parent": "wQwCKRERBHv13NBGGS17n",
               "ctx": null,
-              "_testId": "urn:uuid:0ca7cc43-1f35-41b1-aa5d-36b41a8aef67",
+              "_testId": "urn:uuid:7d269211-00af-485d-bc58-834ad7e367ab",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "INVALID_DID error MUST map to HTTP status 400 (input: \"did:example\")"
@@ -2978,12 +2978,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1906,
+                "_idleStart": 2178,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 288,
+              "duration": 335,
               "state": "passed",
               "speed": "slow"
             },
@@ -3000,9 +3000,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:b87fc4d2-5f5e-4af6-a784-78d0af29dc9b",
+              "_testId": "urn:uuid:93433e29-b56b-406f-8edb-0d4b9edfccf9",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "INVALID_DID error MUST map to HTTP status 400 (input: \"did:example\")"
@@ -3014,12 +3014,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5325,
+                "_idleStart": 7130,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 281,
+              "duration": 474,
               "state": "failed",
               "err": {
                 "message": "expected 406 to equal 400",
@@ -3045,9 +3045,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "Ew_P1QcwacMz0pYtm0-rl",
+              "parent": "5g20sAl6ho1fKkgGUmJzC",
               "ctx": null,
-              "_testId": "urn:uuid:0265f84a-a0da-4cd5-b1da-afdf76935fc3",
+              "_testId": "urn:uuid:132a28be-1a06-4f5a-9c08-0c0a5fba4dc2",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "INVALID_DID error MUST map to HTTP status 400 (input: \"did:example\")"
@@ -3059,12 +3059,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8126,
+                "_idleStart": 11308,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 113,
+              "duration": 191,
               "state": "passed",
               "speed": "slow"
             }
@@ -3087,9 +3087,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "C13ht-tTn-oGOVhJzjcvy",
+              "parent": "wQwCKRERBHv13NBGGS17n",
               "ctx": null,
-              "_testId": "urn:uuid:0dcd7201-cb23-4813-bbbc-036217dcecb6",
+              "_testId": "urn:uuid:528c55d0-4d6c-42ad-b7f8-cf9f8eb449d5",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "METHOD_NOT_SUPPORTED error MUST map to HTTP status 501"
@@ -3101,12 +3101,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 2195,
+                "_idleStart": 2514,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 311,
+              "duration": 345,
               "state": "passed",
               "speed": "slow"
             },
@@ -3123,9 +3123,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:f2b012df-5335-41c2-acbe-8e6828e54f52",
+              "_testId": "urn:uuid:b2d2c4e9-c8f3-4fd7-b528-83a9eff2bd38",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "METHOD_NOT_SUPPORTED error MUST map to HTTP status 501"
@@ -3137,12 +3137,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5606,
+                "_idleStart": 7604,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 272,
+              "duration": 449,
               "state": "failed",
               "err": {
                 "message": "expected 406 to equal 501",
@@ -3168,9 +3168,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "Ew_P1QcwacMz0pYtm0-rl",
+              "parent": "5g20sAl6ho1fKkgGUmJzC",
               "ctx": null,
-              "_testId": "urn:uuid:f26e0164-0f10-42ad-9c2c-6c214d27a171",
+              "_testId": "urn:uuid:34add137-dec0-4e45-972d-a3c3a33e1dba",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "METHOD_NOT_SUPPORTED error MUST map to HTTP status 501"
@@ -3182,12 +3182,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8240,
+                "_idleStart": 11499,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 102,
+              "duration": 193,
               "state": "passed",
               "speed": "slow"
             }
@@ -3220,9 +3220,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:b994cb3b-5a5e-4f0a-92e1-1f25dd8b1371",
+              "_testId": "urn:uuid:193e2191-4e3d-4358-bfb2-3afe539cb853",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "NOT_FOUND error MUST map to HTTP status 404"
@@ -3234,12 +3234,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6140,
+                "_idleStart": 8547,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 278,
+              "duration": 448,
               "state": "failed",
               "err": {
                 "message": "expected 406 to equal 404",
@@ -3265,9 +3265,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "Ew_P1QcwacMz0pYtm0-rl",
+              "parent": "5g20sAl6ho1fKkgGUmJzC",
               "ctx": null,
-              "_testId": "urn:uuid:46d657ee-9db4-488e-bf20-402523bf5f24",
+              "_testId": "urn:uuid:7607469c-0e11-4de4-8898-37999273372e",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "NOT_FOUND error MUST map to HTTP status 404"
@@ -3279,12 +3279,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8343,
+                "_idleStart": 11692,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 148,
+              "duration": 221,
               "state": "passed",
               "speed": "slow"
             }
@@ -3317,9 +3317,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js",
-              "parent": "bwciyftX56lKUOrP3HRQ5",
+              "parent": "leYqhkL2l2vjavrFILJyM",
               "ctx": null,
-              "_testId": "urn:uuid:28fbe839-b047-4d03-bb17-38178e2b3e29",
+              "_testId": "urn:uuid:50b06841-cd90-4d2e-a6b4-71beba588c16",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If deactivated metadata property is true, HTTP response status MUST be 410"
@@ -3331,12 +3331,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6419,
+                "_idleStart": 8996,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 289,
+              "duration": 410,
               "state": "failed",
               "err": {
                 "message": "expected 406 to equal 410",
@@ -3385,16 +3385,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "0ceTEUcCjSWPvUyNmJlfP",
+              "parent": "itJKFj1zA8-2LDE5p2CPy",
               "ctx": null,
-              "_testId": "urn:uuid:456bfe04-7726-4f3a-998c-6a952d2ceb29",
+              "_testId": "urn:uuid:9b3b79f6-9239-4747-b37a-a9c61bd6de9d",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "Implementation has at least one valid DID to test"
               },
               "_events": {},
               "_eventsCount": 1,
-              "duration": 0,
+              "duration": 1,
               "state": "passed",
               "speed": "fast"
             },
@@ -3411,9 +3411,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "0ceTEUcCjSWPvUyNmJlfP",
+              "parent": "itJKFj1zA8-2LDE5p2CPy",
               "ctx": null,
-              "_testId": "urn:uuid:4bcf5811-022a-42e5-a2a5-af6d4ef20ed0",
+              "_testId": "urn:uuid:07ed875a-2bb0-4995-a1b9-8d3770e1a3bb",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "All conformant DID resolvers MUST implement the DID resolution function for at least one DID method"
@@ -3424,7 +3424,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8491,
+                "_idleStart": 11914,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -3446,7 +3446,7 @@
               "_currentRetry": 0,
               "pending": true,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "0ceTEUcCjSWPvUyNmJlfP",
+              "parent": "itJKFj1zA8-2LDE5p2CPy",
               "ctx": null,
               "state": "pending"
             },
@@ -3463,9 +3463,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "0ceTEUcCjSWPvUyNmJlfP",
+              "parent": "itJKFj1zA8-2LDE5p2CPy",
               "ctx": null,
-              "_testId": "urn:uuid:9cff95ec-eebd-4999-b1c8-8bebfb45dded",
+              "_testId": "urn:uuid:89b04281-9d4f-4faa-82cb-c8fb5ae1d559",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "The didResolutionMetadata structure is REQUIRED."
@@ -3476,13 +3476,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8492,
+                "_idleStart": 11914,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#types:~:text=A%20metadata%20structure%20consisting%20of%20values%20relating%20to%20the%20results%20of%20the%20DID%20resolution%20process.%20This%20structure%20is%20REQUIRED",
-              "duration": 1,
+              "duration": 0,
               "state": "passed",
               "speed": "fast"
             },
@@ -3499,9 +3499,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "0ceTEUcCjSWPvUyNmJlfP",
+              "parent": "itJKFj1zA8-2LDE5p2CPy",
               "ctx": null,
-              "_testId": "urn:uuid:3c074a8d-e0b7-4741-bf12-9fb10b33050c",
+              "_testId": "urn:uuid:f1acf5ae-1c04-4e2a-9b3b-e1c0b984f852",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "If resolution is successful, the didDocument MUST be a conformant DID document"
@@ -3512,7 +3512,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8492,
+                "_idleStart": 11914,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -3535,9 +3535,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "0ceTEUcCjSWPvUyNmJlfP",
+              "parent": "itJKFj1zA8-2LDE5p2CPy",
               "ctx": null,
-              "_testId": "urn:uuid:c89bef80-0c22-4de5-96b1-4811b5eb7730",
+              "_testId": "urn:uuid:042b43ed-306e-40f2-af3b-2af7f0f0b666",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "The value of id in the resolved DID document MUST match the DID that was resolved"
@@ -3548,13 +3548,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8493,
+                "_idleStart": 11915,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#types:~:text=The%20value%20of%20id%20in%20the%20resolved%20DID%20document%20MUST%20be%20string%20equal%20to%20the%20DID%20that%20was%20resolved.",
-              "duration": 1,
+              "duration": 0,
               "state": "passed",
               "speed": "fast"
             },
@@ -3571,9 +3571,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "0ceTEUcCjSWPvUyNmJlfP",
+              "parent": "itJKFj1zA8-2LDE5p2CPy",
               "ctx": null,
-              "_testId": "urn:uuid:1f8eed8c-2a1c-46fd-bc96-84a90fd24dac",
+              "_testId": "urn:uuid:454b3557-32f8-4293-9f58-9a3d1e75d9a0",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "If the resolution is successful, the `didDocumentMetadata` MUST be a metadata structure"
@@ -3584,13 +3584,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8493,
+                "_idleStart": 11915,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#did-resolution-options:~:text=If%20the%20resolution%20is%20successful%2C%20this%20MUST%20be%20a%20metadata%20structure",
-              "duration": 0,
+              "duration": 1,
               "state": "passed",
               "speed": "fast"
             },
@@ -3607,9 +3607,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "0ceTEUcCjSWPvUyNmJlfP",
+              "parent": "itJKFj1zA8-2LDE5p2CPy",
               "ctx": null,
-              "_testId": "urn:uuid:296c9107-39f7-426c-82b6-1173cb0ad6af",
+              "_testId": "urn:uuid:1e0fd741-6821-46ae-8c45-81eea6aa939a",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "The did input MUST be a conformant DID; otherwise produces an INVALID_DID error and conformant resolution result"
@@ -3620,7 +3620,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8493,
+                "_idleStart": 11916,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -3652,9 +3652,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "0ceTEUcCjSWPvUyNmJlfP",
+              "parent": "itJKFj1zA8-2LDE5p2CPy",
               "ctx": null,
-              "_testId": "urn:uuid:25612509-44cc-4f3b-b8b2-0b85c48c50c1",
+              "_testId": "urn:uuid:03f4baaf-0529-4317-a2bd-249c671ddab4",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "The error property in DID Resolution Metadata is REQUIRED when there is an error in the resolution process."
@@ -3665,13 +3665,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8494,
+                "_idleStart": 11916,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#types:~:text=If%20the%20resolution%20is%20unsuccessful%2C%20this%20structure%20MUST%20contain%20an%20error%20property%20describing%20the%20error.",
-              "duration": 0,
+              "duration": 1,
               "state": "passed",
               "speed": "fast"
             },
@@ -3688,9 +3688,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "0ceTEUcCjSWPvUyNmJlfP",
+              "parent": "itJKFj1zA8-2LDE5p2CPy",
               "ctx": null,
-              "_testId": "urn:uuid:b7b13bd3-e9d8-4b34-8bf2-b0c800e8a58a",
+              "_testId": "urn:uuid:e8e2b398-912a-4b5f-a2f0-ed1e431a6bb0",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "If the resolution is unsuccessful, the `didDocumentMetadata` output MUST be an empty metadata structure"
@@ -3701,7 +3701,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8494,
+                "_idleStart": 11917,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -3724,9 +3724,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "0ceTEUcCjSWPvUyNmJlfP",
+              "parent": "itJKFj1zA8-2LDE5p2CPy",
               "ctx": null,
-              "_testId": "urn:uuid:b3f8ff34-b1f7-4d8f-8d04-82834e2aee6b",
+              "_testId": "urn:uuid:7b96770a-cd3b-4b70-9bc8-59a85ad32040",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "The did input MUST be a conformant DID; otherwise produces an INVALID_DID error and conformant resolution result"
@@ -3737,13 +3737,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8494,
+                "_idleStart": 11917,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#types:~:text=Validate%20that%20the%20input%20DID%20conforms%20to%20the%20did%20rule%20of%20the%20DID%20Syntax.%20If%20not%2C%20the%20DID%20resolver%20MUST%20return%20the%20following%20result%3A",
-              "duration": 1,
+              "duration": 0,
               "state": "failed",
               "err": {
                 "message": "didResolutionMetadata.error.type: expected 'INVALID_DID' to equal 'https://www.w3.org/ns/did#INVALID_DID'",
@@ -3769,9 +3769,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "0ceTEUcCjSWPvUyNmJlfP",
+              "parent": "itJKFj1zA8-2LDE5p2CPy",
               "ctx": null,
-              "_testId": "urn:uuid:dbbb3dfa-9a4a-4186-bb07-37ab889e3208",
+              "_testId": "urn:uuid:660bcbd1-ba23-4992-861a-5ba9f0dd820f",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "The error property in DID Resolution Metadata is REQUIRED when there is an error in the resolution process."
@@ -3782,7 +3782,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8495,
+                "_idleStart": 11918,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -3805,9 +3805,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "0ceTEUcCjSWPvUyNmJlfP",
+              "parent": "itJKFj1zA8-2LDE5p2CPy",
               "ctx": null,
-              "_testId": "urn:uuid:0191c929-aa40-4444-bf85-f2992cfacf5b",
+              "_testId": "urn:uuid:f0b529ce-826f-4f16-9161-38ac44f7bdc7",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "If the resolution is unsuccessful, the `didDocumentMetadata` output MUST be an empty metadata structure"
@@ -3818,7 +3818,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8495,
+                "_idleStart": 11918,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -3841,9 +3841,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "0ceTEUcCjSWPvUyNmJlfP",
+              "parent": "itJKFj1zA8-2LDE5p2CPy",
               "ctx": null,
-              "_testId": "urn:uuid:77ac12ec-52a8-4fdc-9cce-3fb08098205b",
+              "_testId": "urn:uuid:c150f2ae-29ee-4ea8-9d82-8a0ee5bbddb3",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "If the DID method is not supported, produces a METHOD_NOT_SUPPORTED error and conformant resolution result"
@@ -3854,13 +3854,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8496,
+                "_idleStart": 11918,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#types:~:text=Determine%20whether%20the%20DID%20method%20of%20the%20input%20DID%20is%20supported%20by%20the%20DID%20resolver%20that%20implements%20this%20algorithm.%20If%20not%2C%20the%20DID%20resolver%20MUST%20return%20the%20following%20result%3A",
-              "duration": 1,
+              "duration": 0,
               "state": "failed",
               "err": {
                 "message": "didResolutionMetadata.error.type: expected 'METHOD_NOT_SUPPORTED' to equal 'https://www.w3.org/ns/did#METHOD_NOT_…'",
@@ -3886,9 +3886,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "0ceTEUcCjSWPvUyNmJlfP",
+              "parent": "itJKFj1zA8-2LDE5p2CPy",
               "ctx": null,
-              "_testId": "urn:uuid:e9ad6142-6cc7-4d52-bed2-e1e548ca9e75",
+              "_testId": "urn:uuid:6827d02d-3eef-454c-a574-a3b55bde8953",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "If the resolution options are invalid, produces an INVALID_OPTIONS (or FEATURE_NOT_SUPPORTED) error and conformant resolution result"
@@ -3899,13 +3899,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8498,
+                "_idleStart": 11919,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#types:~:text=are%20valid.%20If%20not%2C%20the%20DID%20resolver%20MUST%20return%20the%20following%20result%3A",
-              "duration": 558,
+              "duration": 649,
               "state": "failed",
               "err": {}
             }
@@ -3926,7 +3926,7 @@
               "_currentRetry": 0,
               "pending": false,
               "type": "hook",
-              "parent": "0ceTEUcCjSWPvUyNmJlfP",
+              "parent": "itJKFj1zA8-2LDE5p2CPy",
               "ctx": null,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
               "originalTitle": "\"before each\" hook: setupRow",
@@ -3945,9 +3945,9 @@
           "_onlyTests": [],
           "_onlySuites": [],
           "delayed": false,
-          "parent": "pBVHdo5HZCDNnigzlfsZZ",
+          "parent": "xOwX8DpLHXd7VFcyecElM",
           "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-          "_testId": "urn:uuid:a0347624-8569-41c0-8275-c45d477d289e"
+          "_testId": "urn:uuid:1f49c508-b68e-4868-b971-508c2bb4afe5"
         },
         {
           "title": "cheqd",
@@ -3967,9 +3967,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:3227876c-e99e-44bf-b9ca-f2a48ff42ed4",
+              "_testId": "urn:uuid:f7a46ada-54f6-495e-9973-dbb3b5a4904a",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "Implementation has at least one valid DID to test"
@@ -3993,9 +3993,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:3743161d-9fc1-4316-8c5d-2bf0a8a087c3",
+              "_testId": "urn:uuid:ca8421e2-2445-41ea-b18c-2c32e8201103",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "All conformant DID resolvers MUST implement the DID resolution function for at least one DID method"
@@ -4006,13 +4006,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9057,
+                "_idleStart": 12570,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#types:~:text=All%20conforming%20DID%20resolvers%20MUST%20implement%20the%20DID%20resolution%20function%20for%20at%20least%20one%20DID%20method",
-              "duration": 1,
+              "duration": 0,
               "state": "failed",
               "err": {
                 "message": "expected false to be true",
@@ -4037,7 +4037,7 @@
               "_currentRetry": 0,
               "pending": true,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
               "state": "pending"
             },
@@ -4054,9 +4054,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:48738879-f395-4bd7-8e96-5c42451c0778",
+              "_testId": "urn:uuid:7ee16527-c4dd-4ac8-8d96-baab73fc87c5",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "The didResolutionMetadata structure is REQUIRED."
@@ -4067,7 +4067,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9057,
+                "_idleStart": 12570,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -4099,9 +4099,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:fffca50f-71e3-4a2a-8b92-c1850b3585a1",
+              "_testId": "urn:uuid:b7a62ba6-6b11-4f61-b6b3-f12efc6fb920",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If resolution is successful, the didDocument MUST be a conformant DID document"
@@ -4112,7 +4112,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9057,
+                "_idleStart": 12570,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -4144,9 +4144,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:e631ff22-d6e1-42b4-b78f-45728b1cd89e",
+              "_testId": "urn:uuid:7572666f-c761-4d2f-a28f-2cf6936a4a1b",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "The value of id in the resolved DID document MUST match the DID that was resolved"
@@ -4157,7 +4157,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9058,
+                "_idleStart": 12570,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -4189,9 +4189,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:85d64c16-9f12-49a7-9968-9faad7fa454d",
+              "_testId": "urn:uuid:07b8038c-1d1d-4899-b984-e80c6f79bfbe",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If the resolution is successful, the `didDocumentMetadata` MUST be a metadata structure"
@@ -4202,7 +4202,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9058,
+                "_idleStart": 12571,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -4234,9 +4234,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:e7e8ddcc-f1ee-40ad-8151-12c3a98041f4",
+              "_testId": "urn:uuid:09f415b2-d037-44aa-9c6c-07df191d18d8",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "All conformant DID resolvers MUST implement the DID resolution function for at least one DID method"
@@ -4247,7 +4247,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9058,
+                "_idleStart": 12571,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -4278,7 +4278,7 @@
               "_currentRetry": 0,
               "pending": true,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
               "state": "pending"
             },
@@ -4295,9 +4295,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:7b1fe84f-6da3-4274-8918-cf54df690c4a",
+              "_testId": "urn:uuid:d621aedd-d61b-408d-92af-1595d0405e23",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "The didResolutionMetadata structure is REQUIRED."
@@ -4308,7 +4308,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9058,
+                "_idleStart": 12571,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -4340,9 +4340,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:905f4d31-bdd0-45bb-b1e6-32ca7c5f5e3d",
+              "_testId": "urn:uuid:1ff2ca79-3160-41b3-9464-d7171c017284",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If resolution is successful, the didDocument MUST be a conformant DID document"
@@ -4353,7 +4353,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9058,
+                "_idleStart": 12571,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -4385,9 +4385,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:81c299da-167f-413b-82ad-077d3847bf94",
+              "_testId": "urn:uuid:236bafe1-4591-414e-a305-4c65eac6538e",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "The value of id in the resolved DID document MUST match the DID that was resolved"
@@ -4398,7 +4398,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9059,
+                "_idleStart": 12571,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -4430,9 +4430,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:9397824b-7f0b-4a64-8953-023b8911e705",
+              "_testId": "urn:uuid:ed48c1f1-989a-49ed-bf84-1afec33ac36c",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If the resolution is successful, the `didDocumentMetadata` MUST be a metadata structure"
@@ -4443,7 +4443,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9059,
+                "_idleStart": 12572,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -4475,9 +4475,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:84f85c8c-088c-47ba-9782-9f913c26dfaf",
+              "_testId": "urn:uuid:86c8c484-d0c1-457b-b16b-49d80530f354",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "The did input MUST be a conformant DID; otherwise produces an INVALID_DID error and conformant resolution result"
@@ -4488,7 +4488,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9059,
+                "_idleStart": 12572,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -4519,9 +4519,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:70487698-e430-475c-b12c-4774b548966a",
+              "_testId": "urn:uuid:78ddef4b-d9c5-4c6a-8a49-3ce71f40f7b9",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "The error property in DID Resolution Metadata is REQUIRED when there is an error in the resolution process."
@@ -4532,13 +4532,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9060,
+                "_idleStart": 12572,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#types:~:text=If%20the%20resolution%20is%20unsuccessful%2C%20this%20structure%20MUST%20contain%20an%20error%20property%20describing%20the%20error.",
-              "duration": 1,
+              "duration": 0,
               "state": "passed",
               "speed": "fast"
             },
@@ -4555,9 +4555,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:03651484-143e-437d-8318-cb5797503292",
+              "_testId": "urn:uuid:318af308-682d-4a0a-a657-27e44d77bc51",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If the resolution is unsuccessful, the `didDocumentMetadata` output MUST be an empty metadata structure"
@@ -4568,13 +4568,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9060,
+                "_idleStart": 12573,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#did-resolution-options:~:text=If%20the%20resolution%20is%20unsuccessful%2C%20this%20output%20MUST%20be%20an%20empty%20metadata%20structure.",
-              "duration": 0,
+              "duration": 1,
               "state": "failed",
               "err": {
                 "message": "expected { didResolutionMetadata: { …(4) } } to have property 'didDocumentMetadata'",
@@ -4582,7 +4582,7 @@
                   "didResolutionMetadata": {
                     "contentType": "application/did-resolution",
                     "error": "representationNotSupported",
-                    "retrieved": "2026-12-06T14:06:12Z",
+                    "retrieved": "2026-12-13T19:39:27Z",
                     "did": {}
                   }
                 },
@@ -4605,9 +4605,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:0e228576-de4a-4a58-ac98-67ea2dff795f",
+              "_testId": "urn:uuid:cb7d4491-1eea-4340-beb0-5e3aa688917f",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "The did input MUST be a conformant DID; otherwise produces an INVALID_DID error and conformant resolution result"
@@ -4618,7 +4618,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9061,
+                "_idleStart": 12574,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -4649,9 +4649,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:7798815a-5abe-4634-9bf4-f14c5adedd23",
+              "_testId": "urn:uuid:d641e516-108c-4b0c-bbff-b6e2f245ba38",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "The error property in DID Resolution Metadata is REQUIRED when there is an error in the resolution process."
@@ -4662,13 +4662,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9062,
+                "_idleStart": 12574,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#types:~:text=If%20the%20resolution%20is%20unsuccessful%2C%20this%20structure%20MUST%20contain%20an%20error%20property%20describing%20the%20error.",
-              "duration": 1,
+              "duration": 0,
               "state": "passed",
               "speed": "fast"
             },
@@ -4685,9 +4685,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:aeb6b3c4-bc65-4e01-a23b-ed2fdd1928ee",
+              "_testId": "urn:uuid:a2a4e15a-21e7-423a-8658-bce86b72e492",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If the resolution is unsuccessful, the `didDocumentMetadata` output MUST be an empty metadata structure"
@@ -4698,7 +4698,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9062,
+                "_idleStart": 12574,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -4712,7 +4712,7 @@
                   "didResolutionMetadata": {
                     "contentType": "application/did-resolution",
                     "error": "representationNotSupported",
-                    "retrieved": "2026-12-06T14:06:12Z",
+                    "retrieved": "2026-12-13T19:39:28Z",
                     "did": {}
                   }
                 },
@@ -4735,9 +4735,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:4bfaa666-97ba-43f7-b1d9-15fb7c84860e",
+              "_testId": "urn:uuid:d35f71b1-477b-4646-9a0d-37aecdf3dc8f",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If the DID method is not supported, produces a METHOD_NOT_SUPPORTED error and conformant resolution result"
@@ -4748,7 +4748,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9063,
+                "_idleStart": 12575,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -4779,9 +4779,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:8722a496-fd4f-4232-80fc-30ee6e899486",
+              "_testId": "urn:uuid:63e6fce4-a83e-41d6-bf42-cfceb97e514d",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If the resolution options are invalid, produces an INVALID_OPTIONS (or FEATURE_NOT_SUPPORTED) error and conformant resolution result"
@@ -4792,13 +4792,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9064,
+                "_idleStart": 12576,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#types:~:text=are%20valid.%20If%20not%2C%20the%20DID%20resolver%20MUST%20return%20the%20following%20result%3A",
-              "duration": 273,
+              "duration": 464,
               "state": "failed",
               "err": {
                 "message": "didResolutionMetadata.error must be an object with a `type` property (e.g. {type: \"https://www.w3.org/ns/did#NOT_FOUND\"}): expected 'representationNotSupported' to be an object",
@@ -4823,9 +4823,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:32e48a66-c16c-4c01-a447-4fd4b2ab0e40",
+              "_testId": "urn:uuid:1aff2f27-3ffb-4a6e-8396-cc2974ad474d",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If the DID does not exist, produces a NOT_FOUND error and conformant resolution result"
@@ -4836,13 +4836,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9337,
+                "_idleStart": 13039,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#types:~:text=does%20not%20exist%2C%20return%20the%20following%20result%3A",
-              "duration": 0,
+              "duration": 1,
               "state": "failed",
               "err": {
                 "message": "didResolutionMetadata.error must be an object with a `type` property (e.g. {type: \"https://www.w3.org/ns/did#NOT_FOUND\"}): expected 'representationNotSupported' to be an object",
@@ -4867,9 +4867,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:464a1ab5-821e-4575-b718-ffeee97ba00d",
+              "_testId": "urn:uuid:cbacbc55-2101-4d06-9fa3-368bfbf2a2b2",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If the DID does not exist, produces a NOT_FOUND error and conformant resolution result"
@@ -4880,7 +4880,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9338,
+                "_idleStart": 13040,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -4911,9 +4911,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:603e08a8-ae33-48e5-94ea-89619760769f",
+              "_testId": "urn:uuid:a3741589-0a06-4bb0-8072-faaaa245058c",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If a DID has been deactivated, DID document metadata MUST include the deactivated property with the boolean value true"
@@ -4924,13 +4924,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9338,
+                "_idleStart": 13041,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#types:~:text=DID%20document%20metadata%20MUST%20include%20this%20property%20with%20the%20boolean%20value%20true",
-              "duration": 1,
+              "duration": 0,
               "state": "failed",
               "err": {
                 "message": "expected { didResolutionMetadata: { …(4) } } to have property 'didDocumentMetadata'",
@@ -4938,7 +4938,7 @@
                   "didResolutionMetadata": {
                     "contentType": "application/did-resolution",
                     "error": "representationNotSupported",
-                    "retrieved": "2026-12-06T14:06:13Z",
+                    "retrieved": "2026-12-13T19:39:30Z",
                     "did": {
                       "didString": "did:cheqd:testnet:4fb1cf4e-55bc-41d7-916a-14fad0c5ed77",
                       "methodSpecificId": "4fb1cf4e-55bc-41d7-916a-14fad0c5ed77",
@@ -4965,9 +4965,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:8481deec-2df7-4fe1-9304-359cfa36b9c7",
+              "_testId": "urn:uuid:ecb70583-7e5e-4060-a73e-8578f0907aac",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If the DID has been deactivated, the didDocument is null"
@@ -4978,7 +4978,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9339,
+                "_idleStart": 13042,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -4992,7 +4992,7 @@
                   "didResolutionMetadata": {
                     "contentType": "application/did-resolution",
                     "error": "representationNotSupported",
-                    "retrieved": "2026-12-06T14:06:13Z",
+                    "retrieved": "2026-12-13T19:39:30Z",
                     "did": {
                       "didString": "did:cheqd:testnet:4fb1cf4e-55bc-41d7-916a-14fad0c5ed77",
                       "methodSpecificId": "4fb1cf4e-55bc-41d7-916a-14fad0c5ed77",
@@ -5023,7 +5023,7 @@
               "_currentRetry": 0,
               "pending": false,
               "type": "hook",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
               "originalTitle": "\"before each\" hook: setupRow",
@@ -5042,9 +5042,9 @@
           "_onlyTests": [],
           "_onlySuites": [],
           "delayed": false,
-          "parent": "pBVHdo5HZCDNnigzlfsZZ",
+          "parent": "xOwX8DpLHXd7VFcyecElM",
           "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-          "_testId": "urn:uuid:278f35b6-96cd-402d-82aa-ac0d8a162b62"
+          "_testId": "urn:uuid:3bee294c-b65b-413d-9385-8ae00d2265eb"
         },
         {
           "title": "iden3",
@@ -5064,9 +5064,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
-              "_testId": "urn:uuid:93c4a3fa-30cc-4970-bcca-7b7f1bce63b9",
+              "_testId": "urn:uuid:d3447172-99c9-4bc9-8a92-ead009d6fe2f",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "Implementation has at least one valid DID to test"
@@ -5090,9 +5090,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
-              "_testId": "urn:uuid:bff78a7f-3e0f-4d7f-80e5-b71a0d1a4a36",
+              "_testId": "urn:uuid:aebdd1e7-c67e-47f7-928c-22177b2bd8a1",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "All conformant DID resolvers MUST implement the DID resolution function for at least one DID method"
@@ -5103,7 +5103,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9340,
+                "_idleStart": 13042,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -5125,7 +5125,7 @@
               "_currentRetry": 0,
               "pending": true,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
               "state": "pending"
             },
@@ -5142,9 +5142,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
-              "_testId": "urn:uuid:49cf66d8-c594-4f3a-a981-ebc31bf2d6ae",
+              "_testId": "urn:uuid:af3650a8-9a2c-4d05-880f-4e0481ccdf35",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "The didResolutionMetadata structure is REQUIRED."
@@ -5155,13 +5155,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9341,
+                "_idleStart": 13043,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#types:~:text=A%20metadata%20structure%20consisting%20of%20values%20relating%20to%20the%20results%20of%20the%20DID%20resolution%20process.%20This%20structure%20is%20REQUIRED",
-              "duration": 1,
+              "duration": 0,
               "state": "passed",
               "speed": "fast"
             },
@@ -5178,9 +5178,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
-              "_testId": "urn:uuid:e3570c9c-3286-4b29-a696-6a1a1b2744a1",
+              "_testId": "urn:uuid:d780ba2f-c045-4336-a3a6-1f6022e2ba3f",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "If resolution is successful, the didDocument MUST be a conformant DID document"
@@ -5191,7 +5191,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9341,
+                "_idleStart": 13043,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -5214,9 +5214,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
-              "_testId": "urn:uuid:07a507fe-d458-4fb9-b733-1de9f5828322",
+              "_testId": "urn:uuid:30a891b6-c404-4415-926c-6716094edb97",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "The value of id in the resolved DID document MUST match the DID that was resolved"
@@ -5227,7 +5227,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9341,
+                "_idleStart": 13043,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -5250,9 +5250,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
-              "_testId": "urn:uuid:5da57ff4-bcc3-4746-8988-4f64c4f14927",
+              "_testId": "urn:uuid:84fdd744-d287-47d8-ba9c-f0d80c6e7c5c",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "If the resolution is successful, the `didDocumentMetadata` MUST be a metadata structure"
@@ -5263,13 +5263,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9341,
+                "_idleStart": 13043,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#did-resolution-options:~:text=If%20the%20resolution%20is%20successful%2C%20this%20MUST%20be%20a%20metadata%20structure",
-              "duration": 0,
+              "duration": 1,
               "state": "passed",
               "speed": "fast"
             },
@@ -5286,9 +5286,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
-              "_testId": "urn:uuid:85c25edf-d97b-4380-878e-eb1de527fe60",
+              "_testId": "urn:uuid:73d106c8-be8d-405d-a858-e7f2ef7621d6",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "The did input MUST be a conformant DID; otherwise produces an INVALID_DID error and conformant resolution result"
@@ -5299,7 +5299,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9341,
+                "_idleStart": 13043,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -5322,9 +5322,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
-              "_testId": "urn:uuid:860d9f1a-a432-48ec-9f7d-8673e58d8ea8",
+              "_testId": "urn:uuid:e3916130-8d75-4e2b-9c8c-665a2a7718d2",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "The error property in DID Resolution Metadata is REQUIRED when there is an error in the resolution process."
@@ -5335,13 +5335,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9342,
+                "_idleStart": 13044,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#types:~:text=If%20the%20resolution%20is%20unsuccessful%2C%20this%20structure%20MUST%20contain%20an%20error%20property%20describing%20the%20error.",
-              "duration": 1,
+              "duration": 0,
               "state": "passed",
               "speed": "fast"
             },
@@ -5358,9 +5358,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
-              "_testId": "urn:uuid:ffd9fd3e-52e6-4a0d-9f43-9b4968bd542a",
+              "_testId": "urn:uuid:77cd9c9e-81fe-4f64-9281-e4602e1d6153",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "If the resolution is unsuccessful, the `didDocumentMetadata` output MUST be an empty metadata structure"
@@ -5371,7 +5371,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9342,
+                "_idleStart": 13044,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -5394,9 +5394,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
-              "_testId": "urn:uuid:4bf26832-71a3-489b-a15a-ca2907353037",
+              "_testId": "urn:uuid:46d4331a-926e-4b89-b7e6-0f4b66977e5a",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "The did input MUST be a conformant DID; otherwise produces an INVALID_DID error and conformant resolution result"
@@ -5407,13 +5407,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9342,
+                "_idleStart": 13044,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#types:~:text=Validate%20that%20the%20input%20DID%20conforms%20to%20the%20did%20rule%20of%20the%20DID%20Syntax.%20If%20not%2C%20the%20DID%20resolver%20MUST%20return%20the%20following%20result%3A",
-              "duration": 0,
+              "duration": 1,
               "state": "passed",
               "speed": "fast"
             },
@@ -5430,9 +5430,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
-              "_testId": "urn:uuid:66d2b655-9891-4dc4-9a78-ddd32cfffe3a",
+              "_testId": "urn:uuid:1a792e0a-ca5a-4a59-951f-de723c0dae2e",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "The error property in DID Resolution Metadata is REQUIRED when there is an error in the resolution process."
@@ -5443,7 +5443,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9342,
+                "_idleStart": 13045,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -5466,9 +5466,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
-              "_testId": "urn:uuid:7b107c6e-f956-4599-bdcc-c376daa8924c",
+              "_testId": "urn:uuid:8beb0b21-fd74-4a0b-81e4-a9ee66e5b992",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "If the resolution is unsuccessful, the `didDocumentMetadata` output MUST be an empty metadata structure"
@@ -5479,7 +5479,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9343,
+                "_idleStart": 13045,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -5502,9 +5502,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
-              "_testId": "urn:uuid:abcf6607-d1ea-4eb8-82f6-82b16ee84554",
+              "_testId": "urn:uuid:ff496164-570d-4ad3-a6f0-ef882a43cd5b",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "If the DID method is not supported, produces a METHOD_NOT_SUPPORTED error and conformant resolution result"
@@ -5515,7 +5515,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9343,
+                "_idleStart": 13045,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -5538,9 +5538,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
-              "_testId": "urn:uuid:4261b35f-6610-44d5-a3b5-93c2aa037800",
+              "_testId": "urn:uuid:ee8fb105-74fe-4288-9c6d-9542133d0c6a",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "If the resolution options are invalid, produces an INVALID_OPTIONS (or FEATURE_NOT_SUPPORTED) error and conformant resolution result"
@@ -5551,13 +5551,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9344,
+                "_idleStart": 13045,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#types:~:text=are%20valid.%20If%20not%2C%20the%20DID%20resolver%20MUST%20return%20the%20following%20result%3A",
-              "duration": 244,
+              "duration": 312,
               "state": "failed",
               "err": {
                 "message": "expected true to be false",
@@ -5583,9 +5583,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
-              "_testId": "urn:uuid:d6959f4f-7362-483e-89c2-dd0aaaf4e00b",
+              "_testId": "urn:uuid:ae1aaba5-af70-4f12-9509-30f52789318f",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "If the DID does not exist, produces a NOT_FOUND error and conformant resolution result"
@@ -5596,7 +5596,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9588,
+                "_idleStart": 13357,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -5623,7 +5623,7 @@
               "_currentRetry": 0,
               "pending": false,
               "type": "hook",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
               "originalTitle": "\"before each\" hook: setupRow",
@@ -5642,9 +5642,9 @@
           "_onlyTests": [],
           "_onlySuites": [],
           "delayed": false,
-          "parent": "pBVHdo5HZCDNnigzlfsZZ",
+          "parent": "xOwX8DpLHXd7VFcyecElM",
           "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-          "_testId": "urn:uuid:825d7e8d-386c-4788-8144-fb75df3f152e"
+          "_testId": "urn:uuid:51ab19b3-45ea-4894-8cb4-05f3ba749fce"
         }
       ],
       "root": false,
@@ -5660,13 +5660,13 @@
       "_onlyTests": [],
       "_onlySuites": [],
       "delayed": false,
-      "parent": "F5XrRffTFHYqrKG6_B8eM",
+      "parent": "khhumMVuU8cMznM4FndIy",
       "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
       "matrix": true,
       "report": true,
       "rowLabel": "Test Name",
       "columnLabel": "Implementer",
-      "_testId": "urn:uuid:a6bc9f80-3053-4c62-866a-dd34ffdc8370",
+      "_testId": "urn:uuid:8d9f8721-ba6a-44f2-b7e2-085edffd7efe",
       "columns": [
         "DIF",
         "cheqd",
@@ -5689,16 +5689,16 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "0ceTEUcCjSWPvUyNmJlfP",
+              "parent": "itJKFj1zA8-2LDE5p2CPy",
               "ctx": null,
-              "_testId": "urn:uuid:456bfe04-7726-4f3a-998c-6a952d2ceb29",
+              "_testId": "urn:uuid:9b3b79f6-9239-4747-b37a-a9c61bd6de9d",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "Implementation has at least one valid DID to test"
               },
               "_events": {},
               "_eventsCount": 1,
-              "duration": 0,
+              "duration": 1,
               "state": "passed",
               "speed": "fast"
             },
@@ -5715,9 +5715,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:3227876c-e99e-44bf-b9ca-f2a48ff42ed4",
+              "_testId": "urn:uuid:f7a46ada-54f6-495e-9973-dbb3b5a4904a",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "Implementation has at least one valid DID to test"
@@ -5741,9 +5741,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
-              "_testId": "urn:uuid:93c4a3fa-30cc-4970-bcca-7b7f1bce63b9",
+              "_testId": "urn:uuid:d3447172-99c9-4bc9-8a92-ead009d6fe2f",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "Implementation has at least one valid DID to test"
@@ -5773,9 +5773,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "0ceTEUcCjSWPvUyNmJlfP",
+              "parent": "itJKFj1zA8-2LDE5p2CPy",
               "ctx": null,
-              "_testId": "urn:uuid:4bcf5811-022a-42e5-a2a5-af6d4ef20ed0",
+              "_testId": "urn:uuid:07ed875a-2bb0-4995-a1b9-8d3770e1a3bb",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "All conformant DID resolvers MUST implement the DID resolution function for at least one DID method"
@@ -5786,7 +5786,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8491,
+                "_idleStart": 11914,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -5809,9 +5809,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:e7e8ddcc-f1ee-40ad-8151-12c3a98041f4",
+              "_testId": "urn:uuid:09f415b2-d037-44aa-9c6c-07df191d18d8",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "All conformant DID resolvers MUST implement the DID resolution function for at least one DID method"
@@ -5822,7 +5822,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9058,
+                "_idleStart": 12571,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -5854,9 +5854,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
-              "_testId": "urn:uuid:bff78a7f-3e0f-4d7f-80e5-b71a0d1a4a36",
+              "_testId": "urn:uuid:aebdd1e7-c67e-47f7-928c-22177b2bd8a1",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "All conformant DID resolvers MUST implement the DID resolution function for at least one DID method"
@@ -5867,7 +5867,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9340,
+                "_idleStart": 13042,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -5896,9 +5896,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "0ceTEUcCjSWPvUyNmJlfP",
+              "parent": "itJKFj1zA8-2LDE5p2CPy",
               "ctx": null,
-              "_testId": "urn:uuid:9cff95ec-eebd-4999-b1c8-8bebfb45dded",
+              "_testId": "urn:uuid:89b04281-9d4f-4faa-82cb-c8fb5ae1d559",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "The didResolutionMetadata structure is REQUIRED."
@@ -5909,13 +5909,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8492,
+                "_idleStart": 11914,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#types:~:text=A%20metadata%20structure%20consisting%20of%20values%20relating%20to%20the%20results%20of%20the%20DID%20resolution%20process.%20This%20structure%20is%20REQUIRED",
-              "duration": 1,
+              "duration": 0,
               "state": "passed",
               "speed": "fast"
             },
@@ -5932,9 +5932,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:7b1fe84f-6da3-4274-8918-cf54df690c4a",
+              "_testId": "urn:uuid:d621aedd-d61b-408d-92af-1595d0405e23",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "The didResolutionMetadata structure is REQUIRED."
@@ -5945,7 +5945,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9058,
+                "_idleStart": 12571,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -5977,9 +5977,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
-              "_testId": "urn:uuid:49cf66d8-c594-4f3a-a981-ebc31bf2d6ae",
+              "_testId": "urn:uuid:af3650a8-9a2c-4d05-880f-4e0481ccdf35",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "The didResolutionMetadata structure is REQUIRED."
@@ -5990,13 +5990,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9341,
+                "_idleStart": 13043,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#types:~:text=A%20metadata%20structure%20consisting%20of%20values%20relating%20to%20the%20results%20of%20the%20DID%20resolution%20process.%20This%20structure%20is%20REQUIRED",
-              "duration": 1,
+              "duration": 0,
               "state": "passed",
               "speed": "fast"
             }
@@ -6019,9 +6019,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "0ceTEUcCjSWPvUyNmJlfP",
+              "parent": "itJKFj1zA8-2LDE5p2CPy",
               "ctx": null,
-              "_testId": "urn:uuid:3c074a8d-e0b7-4741-bf12-9fb10b33050c",
+              "_testId": "urn:uuid:f1acf5ae-1c04-4e2a-9b3b-e1c0b984f852",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "If resolution is successful, the didDocument MUST be a conformant DID document"
@@ -6032,7 +6032,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8492,
+                "_idleStart": 11914,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -6055,9 +6055,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:905f4d31-bdd0-45bb-b1e6-32ca7c5f5e3d",
+              "_testId": "urn:uuid:1ff2ca79-3160-41b3-9464-d7171c017284",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If resolution is successful, the didDocument MUST be a conformant DID document"
@@ -6068,7 +6068,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9058,
+                "_idleStart": 12571,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -6100,9 +6100,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
-              "_testId": "urn:uuid:e3570c9c-3286-4b29-a696-6a1a1b2744a1",
+              "_testId": "urn:uuid:d780ba2f-c045-4336-a3a6-1f6022e2ba3f",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "If resolution is successful, the didDocument MUST be a conformant DID document"
@@ -6113,7 +6113,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9341,
+                "_idleStart": 13043,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -6142,9 +6142,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "0ceTEUcCjSWPvUyNmJlfP",
+              "parent": "itJKFj1zA8-2LDE5p2CPy",
               "ctx": null,
-              "_testId": "urn:uuid:c89bef80-0c22-4de5-96b1-4811b5eb7730",
+              "_testId": "urn:uuid:042b43ed-306e-40f2-af3b-2af7f0f0b666",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "The value of id in the resolved DID document MUST match the DID that was resolved"
@@ -6155,13 +6155,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8493,
+                "_idleStart": 11915,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#types:~:text=The%20value%20of%20id%20in%20the%20resolved%20DID%20document%20MUST%20be%20string%20equal%20to%20the%20DID%20that%20was%20resolved.",
-              "duration": 1,
+              "duration": 0,
               "state": "passed",
               "speed": "fast"
             },
@@ -6178,9 +6178,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:81c299da-167f-413b-82ad-077d3847bf94",
+              "_testId": "urn:uuid:236bafe1-4591-414e-a305-4c65eac6538e",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "The value of id in the resolved DID document MUST match the DID that was resolved"
@@ -6191,7 +6191,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9059,
+                "_idleStart": 12571,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -6223,9 +6223,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
-              "_testId": "urn:uuid:07a507fe-d458-4fb9-b733-1de9f5828322",
+              "_testId": "urn:uuid:30a891b6-c404-4415-926c-6716094edb97",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "The value of id in the resolved DID document MUST match the DID that was resolved"
@@ -6236,7 +6236,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9341,
+                "_idleStart": 13043,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -6265,9 +6265,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "0ceTEUcCjSWPvUyNmJlfP",
+              "parent": "itJKFj1zA8-2LDE5p2CPy",
               "ctx": null,
-              "_testId": "urn:uuid:1f8eed8c-2a1c-46fd-bc96-84a90fd24dac",
+              "_testId": "urn:uuid:454b3557-32f8-4293-9f58-9a3d1e75d9a0",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "If the resolution is successful, the `didDocumentMetadata` MUST be a metadata structure"
@@ -6278,13 +6278,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8493,
+                "_idleStart": 11915,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#did-resolution-options:~:text=If%20the%20resolution%20is%20successful%2C%20this%20MUST%20be%20a%20metadata%20structure",
-              "duration": 0,
+              "duration": 1,
               "state": "passed",
               "speed": "fast"
             },
@@ -6301,9 +6301,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:9397824b-7f0b-4a64-8953-023b8911e705",
+              "_testId": "urn:uuid:ed48c1f1-989a-49ed-bf84-1afec33ac36c",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If the resolution is successful, the `didDocumentMetadata` MUST be a metadata structure"
@@ -6314,7 +6314,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9059,
+                "_idleStart": 12572,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -6346,9 +6346,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
-              "_testId": "urn:uuid:5da57ff4-bcc3-4746-8988-4f64c4f14927",
+              "_testId": "urn:uuid:84fdd744-d287-47d8-ba9c-f0d80c6e7c5c",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "If the resolution is successful, the `didDocumentMetadata` MUST be a metadata structure"
@@ -6359,13 +6359,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9341,
+                "_idleStart": 13043,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#did-resolution-options:~:text=If%20the%20resolution%20is%20successful%2C%20this%20MUST%20be%20a%20metadata%20structure",
-              "duration": 0,
+              "duration": 1,
               "state": "passed",
               "speed": "fast"
             }
@@ -6388,9 +6388,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "0ceTEUcCjSWPvUyNmJlfP",
+              "parent": "itJKFj1zA8-2LDE5p2CPy",
               "ctx": null,
-              "_testId": "urn:uuid:b3f8ff34-b1f7-4d8f-8d04-82834e2aee6b",
+              "_testId": "urn:uuid:7b96770a-cd3b-4b70-9bc8-59a85ad32040",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "The did input MUST be a conformant DID; otherwise produces an INVALID_DID error and conformant resolution result"
@@ -6401,13 +6401,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8494,
+                "_idleStart": 11917,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#types:~:text=Validate%20that%20the%20input%20DID%20conforms%20to%20the%20did%20rule%20of%20the%20DID%20Syntax.%20If%20not%2C%20the%20DID%20resolver%20MUST%20return%20the%20following%20result%3A",
-              "duration": 1,
+              "duration": 0,
               "state": "failed",
               "err": {
                 "message": "didResolutionMetadata.error.type: expected 'INVALID_DID' to equal 'https://www.w3.org/ns/did#INVALID_DID'",
@@ -6433,9 +6433,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:0e228576-de4a-4a58-ac98-67ea2dff795f",
+              "_testId": "urn:uuid:cb7d4491-1eea-4340-beb0-5e3aa688917f",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "The did input MUST be a conformant DID; otherwise produces an INVALID_DID error and conformant resolution result"
@@ -6446,7 +6446,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9061,
+                "_idleStart": 12574,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -6477,9 +6477,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
-              "_testId": "urn:uuid:4bf26832-71a3-489b-a15a-ca2907353037",
+              "_testId": "urn:uuid:46d4331a-926e-4b89-b7e6-0f4b66977e5a",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "The did input MUST be a conformant DID; otherwise produces an INVALID_DID error and conformant resolution result"
@@ -6490,13 +6490,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9342,
+                "_idleStart": 13044,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#types:~:text=Validate%20that%20the%20input%20DID%20conforms%20to%20the%20did%20rule%20of%20the%20DID%20Syntax.%20If%20not%2C%20the%20DID%20resolver%20MUST%20return%20the%20following%20result%3A",
-              "duration": 0,
+              "duration": 1,
               "state": "passed",
               "speed": "fast"
             }
@@ -6519,9 +6519,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "0ceTEUcCjSWPvUyNmJlfP",
+              "parent": "itJKFj1zA8-2LDE5p2CPy",
               "ctx": null,
-              "_testId": "urn:uuid:dbbb3dfa-9a4a-4186-bb07-37ab889e3208",
+              "_testId": "urn:uuid:660bcbd1-ba23-4992-861a-5ba9f0dd820f",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "The error property in DID Resolution Metadata is REQUIRED when there is an error in the resolution process."
@@ -6532,7 +6532,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8495,
+                "_idleStart": 11918,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -6555,9 +6555,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:7798815a-5abe-4634-9bf4-f14c5adedd23",
+              "_testId": "urn:uuid:d641e516-108c-4b0c-bbff-b6e2f245ba38",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "The error property in DID Resolution Metadata is REQUIRED when there is an error in the resolution process."
@@ -6568,13 +6568,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9062,
+                "_idleStart": 12574,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#types:~:text=If%20the%20resolution%20is%20unsuccessful%2C%20this%20structure%20MUST%20contain%20an%20error%20property%20describing%20the%20error.",
-              "duration": 1,
+              "duration": 0,
               "state": "passed",
               "speed": "fast"
             },
@@ -6591,9 +6591,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
-              "_testId": "urn:uuid:66d2b655-9891-4dc4-9a78-ddd32cfffe3a",
+              "_testId": "urn:uuid:1a792e0a-ca5a-4a59-951f-de723c0dae2e",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "The error property in DID Resolution Metadata is REQUIRED when there is an error in the resolution process."
@@ -6604,7 +6604,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9342,
+                "_idleStart": 13045,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -6633,9 +6633,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "0ceTEUcCjSWPvUyNmJlfP",
+              "parent": "itJKFj1zA8-2LDE5p2CPy",
               "ctx": null,
-              "_testId": "urn:uuid:0191c929-aa40-4444-bf85-f2992cfacf5b",
+              "_testId": "urn:uuid:f0b529ce-826f-4f16-9161-38ac44f7bdc7",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "If the resolution is unsuccessful, the `didDocumentMetadata` output MUST be an empty metadata structure"
@@ -6646,7 +6646,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8495,
+                "_idleStart": 11918,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -6669,9 +6669,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:aeb6b3c4-bc65-4e01-a23b-ed2fdd1928ee",
+              "_testId": "urn:uuid:a2a4e15a-21e7-423a-8658-bce86b72e492",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If the resolution is unsuccessful, the `didDocumentMetadata` output MUST be an empty metadata structure"
@@ -6682,7 +6682,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9062,
+                "_idleStart": 12574,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -6696,7 +6696,7 @@
                   "didResolutionMetadata": {
                     "contentType": "application/did-resolution",
                     "error": "representationNotSupported",
-                    "retrieved": "2026-12-06T14:06:12Z",
+                    "retrieved": "2026-12-13T19:39:28Z",
                     "did": {}
                   }
                 },
@@ -6719,9 +6719,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
-              "_testId": "urn:uuid:7b107c6e-f956-4599-bdcc-c376daa8924c",
+              "_testId": "urn:uuid:8beb0b21-fd74-4a0b-81e4-a9ee66e5b992",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "If the resolution is unsuccessful, the `didDocumentMetadata` output MUST be an empty metadata structure"
@@ -6732,7 +6732,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9343,
+                "_idleStart": 13045,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -6761,9 +6761,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "0ceTEUcCjSWPvUyNmJlfP",
+              "parent": "itJKFj1zA8-2LDE5p2CPy",
               "ctx": null,
-              "_testId": "urn:uuid:77ac12ec-52a8-4fdc-9cce-3fb08098205b",
+              "_testId": "urn:uuid:c150f2ae-29ee-4ea8-9d82-8a0ee5bbddb3",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "If the DID method is not supported, produces a METHOD_NOT_SUPPORTED error and conformant resolution result"
@@ -6774,13 +6774,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8496,
+                "_idleStart": 11918,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#types:~:text=Determine%20whether%20the%20DID%20method%20of%20the%20input%20DID%20is%20supported%20by%20the%20DID%20resolver%20that%20implements%20this%20algorithm.%20If%20not%2C%20the%20DID%20resolver%20MUST%20return%20the%20following%20result%3A",
-              "duration": 1,
+              "duration": 0,
               "state": "failed",
               "err": {
                 "message": "didResolutionMetadata.error.type: expected 'METHOD_NOT_SUPPORTED' to equal 'https://www.w3.org/ns/did#METHOD_NOT_…'",
@@ -6806,9 +6806,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:4bfaa666-97ba-43f7-b1d9-15fb7c84860e",
+              "_testId": "urn:uuid:d35f71b1-477b-4646-9a0d-37aecdf3dc8f",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If the DID method is not supported, produces a METHOD_NOT_SUPPORTED error and conformant resolution result"
@@ -6819,7 +6819,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9063,
+                "_idleStart": 12575,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -6850,9 +6850,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
-              "_testId": "urn:uuid:abcf6607-d1ea-4eb8-82f6-82b16ee84554",
+              "_testId": "urn:uuid:ff496164-570d-4ad3-a6f0-ef882a43cd5b",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "If the DID method is not supported, produces a METHOD_NOT_SUPPORTED error and conformant resolution result"
@@ -6863,7 +6863,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9343,
+                "_idleStart": 13045,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -6892,9 +6892,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "0ceTEUcCjSWPvUyNmJlfP",
+              "parent": "itJKFj1zA8-2LDE5p2CPy",
               "ctx": null,
-              "_testId": "urn:uuid:e9ad6142-6cc7-4d52-bed2-e1e548ca9e75",
+              "_testId": "urn:uuid:6827d02d-3eef-454c-a574-a3b55bde8953",
               "cell": {
                 "columnId": "DIF",
                 "rowId": "If the resolution options are invalid, produces an INVALID_OPTIONS (or FEATURE_NOT_SUPPORTED) error and conformant resolution result"
@@ -6905,13 +6905,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 8498,
+                "_idleStart": 11919,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#types:~:text=are%20valid.%20If%20not%2C%20the%20DID%20resolver%20MUST%20return%20the%20following%20result%3A",
-              "duration": 558,
+              "duration": 649,
               "state": "failed",
               "err": {}
             },
@@ -6928,9 +6928,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:8722a496-fd4f-4232-80fc-30ee6e899486",
+              "_testId": "urn:uuid:63e6fce4-a83e-41d6-bf42-cfceb97e514d",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If the resolution options are invalid, produces an INVALID_OPTIONS (or FEATURE_NOT_SUPPORTED) error and conformant resolution result"
@@ -6941,13 +6941,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9064,
+                "_idleStart": 12576,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#types:~:text=are%20valid.%20If%20not%2C%20the%20DID%20resolver%20MUST%20return%20the%20following%20result%3A",
-              "duration": 273,
+              "duration": 464,
               "state": "failed",
               "err": {
                 "message": "didResolutionMetadata.error must be an object with a `type` property (e.g. {type: \"https://www.w3.org/ns/did#NOT_FOUND\"}): expected 'representationNotSupported' to be an object",
@@ -6972,9 +6972,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
-              "_testId": "urn:uuid:4261b35f-6610-44d5-a3b5-93c2aa037800",
+              "_testId": "urn:uuid:ee8fb105-74fe-4288-9c6d-9542133d0c6a",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "If the resolution options are invalid, produces an INVALID_OPTIONS (or FEATURE_NOT_SUPPORTED) error and conformant resolution result"
@@ -6985,13 +6985,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9344,
+                "_idleStart": 13045,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#types:~:text=are%20valid.%20If%20not%2C%20the%20DID%20resolver%20MUST%20return%20the%20following%20result%3A",
-              "duration": 244,
+              "duration": 312,
               "state": "failed",
               "err": {
                 "message": "expected true to be false",
@@ -7033,9 +7033,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:464a1ab5-821e-4575-b718-ffeee97ba00d",
+              "_testId": "urn:uuid:cbacbc55-2101-4d06-9fa3-368bfbf2a2b2",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If the DID does not exist, produces a NOT_FOUND error and conformant resolution result"
@@ -7046,7 +7046,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9338,
+                "_idleStart": 13040,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -7077,9 +7077,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "jdw9lnM3kCzVGqCAVsNxp",
+              "parent": "wDuMe0GqBu2fPV2Q-ez2A",
               "ctx": null,
-              "_testId": "urn:uuid:d6959f4f-7362-483e-89c2-dd0aaaf4e00b",
+              "_testId": "urn:uuid:ae1aaba5-af70-4f12-9509-30f52789318f",
               "cell": {
                 "columnId": "iden3",
                 "rowId": "If the DID does not exist, produces a NOT_FOUND error and conformant resolution result"
@@ -7090,7 +7090,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9588,
+                "_idleStart": 13357,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -7129,9 +7129,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:603e08a8-ae33-48e5-94ea-89619760769f",
+              "_testId": "urn:uuid:a3741589-0a06-4bb0-8072-faaaa245058c",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If a DID has been deactivated, DID document metadata MUST include the deactivated property with the boolean value true"
@@ -7142,13 +7142,13 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9338,
+                "_idleStart": 13041,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
               "link": "https://w3c.github.io/did-resolution/#types:~:text=DID%20document%20metadata%20MUST%20include%20this%20property%20with%20the%20boolean%20value%20true",
-              "duration": 1,
+              "duration": 0,
               "state": "failed",
               "err": {
                 "message": "expected { didResolutionMetadata: { …(4) } } to have property 'didDocumentMetadata'",
@@ -7156,7 +7156,7 @@
                   "didResolutionMetadata": {
                     "contentType": "application/did-resolution",
                     "error": "representationNotSupported",
-                    "retrieved": "2026-12-06T14:06:13Z",
+                    "retrieved": "2026-12-13T19:39:30Z",
                     "did": {
                       "didString": "did:cheqd:testnet:4fb1cf4e-55bc-41d7-916a-14fad0c5ed77",
                       "methodSpecificId": "4fb1cf4e-55bc-41d7-916a-14fad0c5ed77",
@@ -7209,9 +7209,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js",
-              "parent": "r1dOnHcqHl4lwV2BoVPLn",
+              "parent": "PwYkizPCfbznwuIs5yKxx",
               "ctx": null,
-              "_testId": "urn:uuid:8481deec-2df7-4fe1-9304-359cfa36b9c7",
+              "_testId": "urn:uuid:ecb70583-7e5e-4060-a73e-8578f0907aac",
               "cell": {
                 "columnId": "cheqd",
                 "rowId": "If the DID has been deactivated, the didDocument is null"
@@ -7222,7 +7222,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 9339,
+                "_idleStart": 13042,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -7236,7 +7236,7 @@
                   "didResolutionMetadata": {
                     "contentType": "application/did-resolution",
                     "error": "representationNotSupported",
-                    "retrieved": "2026-12-06T14:06:13Z",
+                    "retrieved": "2026-12-13T19:39:30Z",
                     "did": {
                       "didString": "did:cheqd:testnet:4fb1cf4e-55bc-41d7-916a-14fad0c5ed77",
                       "methodSpecificId": "4fb1cf4e-55bc-41d7-916a-14fad0c5ed77",
