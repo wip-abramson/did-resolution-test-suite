@@ -4,32 +4,54 @@
 // Usage: node did-url-dereferencing/reference-client/run.js
 import {readFileSync, writeFileSync} from 'node:fs';
 import {dereference} from './dereference.js';
+import {isDeepStrictEqual} from 'node:util';
 
 const fixtures = new URL('../fixtures/', import.meta.url);
 const load = name => JSON.parse(readFileSync(new URL(name, fixtures)));
 const {version, cases} = load('did-urls.json');
 const didResolutionResult = load('did-resolution-result.json');
 const notFoundErrorResult = load('did-resolution-result-not-found.json');
+const otherResults = load('did-resolution-results.json');
+const strategies = load('test-strategies.json');
 
 // The client configuration every implementation is asked to set up
 const resolvers = {
-  test: async did => did === 'did:test:deref' ?
-    didResolutionResult : notFoundErrorResult
+  test: async (did, options) => {
+    if(did === 'did:test:deref') {
+      return didResolutionResult;
+    }
+    const entry = otherResults[did];
+    if(!entry) {
+      return notFoundErrorResult;
+    }
+    const variant = entry.byResolutionOptions?.find(
+      ({resolutionOptions}) => isDeepStrictEqual(resolutionOptions, options));
+    return (variant ?? entry).result;
+  }
 };
-const echo = type => async ({id}) => ({handler: type, id});
-const handlers = {
-  DIDCommMessaging: echo('DIDCommMessaging'),
-  LinkedResource: echo('LinkedResource')
-};
+const echo = name => async object =>
+  object?.id === undefined ? {handler: name} : {handler: name, id: object.id};
+const handlers = Object.fromEntries(
+  ['DIDCommMessaging', 'LinkedResource',
+    ...Object.values(strategies).flatMap(Object.values)]
+    .map(name => [name, echo(name)]));
 
 const results = {};
-for(const {id, didUrl} of cases) {
-  results[id] = await dereference(didUrl, {resolvers, handlers});
+for(const {id, didUrl, configuration = {}} of cases) {
+  const {omitHandlers = [], promote = [], relativeRef = false} = configuration;
+  results[id] = await dereference(didUrl, {
+    resolvers,
+    handlers: Object.fromEntries(Object.entries(handlers)
+      .filter(([name]) => !omitHandlers.includes(name))),
+    strategies,
+    promote,
+    relativeRef
+  });
 }
 
 const report = {
   name: 'Reference Client',
-  implementationVersion: '0.1.0',
+  implementationVersion: '0.2.0',
   vectorsVersion: version,
   date: new Date().toISOString(),
   harness: 'https://github.com/wip-abramson/did-resolution-test-suite/blob/' +

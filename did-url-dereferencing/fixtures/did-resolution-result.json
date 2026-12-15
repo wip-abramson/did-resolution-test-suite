@@ -61,7 +61,7 @@
     }]
   },
   "didResolutionMetadata": {
-    "contentType": "application/did+json"
+    "contentType": "application/did"
   },
   "didDocumentMetadata": {
     "created": "2026-01-01T00:00:00Z",
