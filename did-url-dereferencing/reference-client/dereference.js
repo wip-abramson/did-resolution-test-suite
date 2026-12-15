@@ -25,15 +25,26 @@ class DereferencingError extends Error {}
  * @param {string} didUrl - The DID URL to dereference.
  * @param {object} options - Options.
  * @param {object} options.resolvers - Map of DID method name to an async
- *   function that takes a DID and returns a DID resolution result.
- * @param {object} [options.handlers] - Map of type name to an async function
- *   that takes the selected object and the DID URL and returns content.
+ *   function that takes a DID and resolution options and returns a DID
+ *   resolution result.
+ * @param {object} [options.handlers] - Map of strategy name to an async
+ *   function that takes the selected object and the DID URL and returns
+ *   content.
+ * @param {object} [options.strategies] - Strategies defined for the Document
+ *   Properties, Method-Specific, Query Parameters and Metadata Steps, in the
+ *   form of fixtures/test-strategies.json.
+ * @param {Array<string>} [options.promote] - Query parameters to pass to the
+ *   resolver as resolution options (section 5.1.1).
+ * @param {boolean} [options.relativeRef] - Whether to apply relativeRef.
  * @returns {Promise<object>} Either {content, resourceUrl?, errors} or
  *   {error}.
  */
-export async function dereference(didUrl, {resolvers, handlers = {}}) {
+export async function dereference(didUrl, {
+  resolvers, handlers = {}, strategies = {}, promote = [], relativeRef = false
+}) {
   try {
-    return await run(didUrl, {resolvers, handlers});
+    return await run(
+      didUrl, {resolvers, handlers, strategies, promote, relativeRef});
   } catch(e) {
     if(e instanceof DereferencingError) {
       return {error: e.message};
@@ -42,21 +53,27 @@ export async function dereference(didUrl, {resolvers, handlers = {}}) {
   }
 }
 
-async function run(didUrl, {resolvers, handlers}) {
+async function run(
+  didUrl, {resolvers, handlers, strategies, promote, relativeRef}) {
   // 5.1.1 Prepare for Resolution
   const parsed = DID_URL.exec(didUrl);
   if(!parsed) {
     throw new DereferencingError('INVALID_DID_URL');
   }
-  const [, did, method, path, query = ''] = parsed;
+  const [, did, method, path, query = '', fragment] = parsed;
   const resolve = resolvers[method];
   if(!resolve) {
     throw new DereferencingError('DEREFERENCING_ERROR_FAILED');
   }
+  // Only the query parameters the caller chose are promoted to resolution
+  // options
+  const params = new URLSearchParams(query);
+  const resolutionOptions = Object.fromEntries(promote
+    .filter(name => params.has(name))
+    .map(name => [name, params.get(name)]));
 
-  // 5.1.2 Resolve the DID. No query parameters are promoted to resolution
-  // options: the test resolver returns a fixed result
-  const resolutionResult = await resolve(did);
+  // 5.1.2 Resolve the DID
+  const resolutionResult = await resolve(did, resolutionOptions);
   if(resolutionResult.didResolutionMetadata.error) {
     throw new DereferencingError('DEREFERENCING_ERROR_RESOLUTION_ERROR');
   }
@@ -65,37 +82,56 @@ async function run(didUrl, {resolvers, handlers}) {
   // 5.1.3 Determine Handling Strategy
   const errors = [];
   const strategy = determineStrategy(
-    {did, path, query, didDocument, errors});
+    {did, path, params, resolutionResult, strategies, errors});
 
   // 5.1.4 Invoke the Handler
-  if(strategy.name === 'returnDidDocument') {
-    return {content: didDocument, errors};
-  }
   if(strategy.name === 'defaultServiceHandler') {
-    return {...await defaultServiceHandler(strategy.object, path), errors};
+    const ref = relativeRef ? params.get('relativeRef') : null;
+    return {...await defaultServiceHandler(strategy.object, path, ref), errors};
   }
-  const handler = handlers[strategy.name];
-  if(!handler) {
-    throw new DereferencingError('DEREFERENCING_ERROR_HANDLER_NOT_FOUND');
+  if(strategy.name !== 'returnDidDocument') {
+    const handler = handlers[strategy.name];
+    if(!handler) {
+      throw new DereferencingError('DEREFERENCING_ERROR_HANDLER_NOT_FOUND');
+    }
+    return {content: await handler(strategy.object, didUrl), errors};
   }
-  return {content: await handler(strategy.object, didUrl), errors};
+
+  // 5.1.5 Use the Handler Result. A fragment in a DID document identifies the
+  // object whose id matches it: application/did (DID 1.1 Appendix E.1) refers
+  // to Fragment Resolution in Controlled Identifiers 1.0. When the document
+  // came back because of an error in 5.1.3, the fragment is not applied: that
+  // case is still open (w3c/did-resolution#424)
+  if(fragment !== undefined && errors.length === 0) {
+    const object = fragmentResolution(didDocument, fragment);
+    if(!object) {
+      throw new DereferencingError('DEREFERENCING_ERROR_FAILED');
+    }
+    return {content: object, errors};
+  }
+  return {content: didDocument, errors};
 }
 
-function determineStrategy({did, path, query, didDocument, errors}) {
+function determineStrategy(
+  {did, path, params, resolutionResult, strategies, errors}) {
+  const {didDocument, didDocumentMetadata = {}} = resolutionResult;
   const returnDidDocument = {name: 'returnDidDocument'};
 
   // Services Step
-  const serviceParams = new URLSearchParams(query).getAll('service');
+  const serviceParams = params.getAll('service');
   if(serviceParams.length > 1) {
     errors.push('DEREFERENCING_ERROR_MULTIPLE_SERVICE_PARAMETERS');
     return returnDidDocument;
   }
   if(serviceParams.length === 1) {
-    const service = selectService(did, serviceParams[0], didDocument);
-    if(!service) {
-      errors.push('DEREFERENCING_ERROR_SERVICE_NOT_FOUND');
+    const services = selectService(serviceParams[0], didDocument);
+    if(services.length !== 1) {
+      errors.push(services.length ?
+        'DEREFERENCING_ERROR_MULTIPLE_MATCHING_SERVICES' :
+        'DEREFERENCING_ERROR_SERVICE_NOT_FOUND');
       return returnDidDocument;
     }
+    const [service] = services;
     const strategy = strategyForType(types(service)) ??
       {name: 'defaultServiceHandler'};
     return {...strategy, object: service};
@@ -126,7 +162,51 @@ function determineStrategy({did, path, query, didDocument, errors}) {
   }
 
   // Document Properties, Method-Specific, Query Parameters and Metadata
-  // Steps: nothing in the spec defines a strategy for these yet
+  // Steps: no specification defines a strategy for these yet, so the suite
+  // defines test-only ones (fixtures/test-strategies.json)
+  const {
+    documentProperties = {}, methods = {}, queryParameters = {},
+    didDocumentMetadata: metadataProperties = {}
+  } = strategies;
+
+  // Document Properties Step
+  const properties = Object.keys(documentProperties)
+    .filter(name => Object.hasOwn(didDocument, name));
+  if(properties.length > 1) {
+    errors.push('DEREFERENCING_ERROR_MULTIPLE_DOCUMENT_PROPERTIES');
+    return returnDidDocument;
+  }
+  if(properties.length === 1) {
+    const [name] = properties;
+    return {name: documentProperties[name], object: didDocument[name]};
+  }
+
+  // Method-Specific Step
+  if(Object.hasOwn(methods, did)) {
+    return {name: methods[did]};
+  }
+
+  // Query Parameters Step
+  const queryNames = Object.keys(queryParameters)
+    .filter(name => params.has(name));
+  if(queryNames.length > 1) {
+    errors.push('DEREFERENCING_ERROR_MULTIPLE_QUERY_PARAMETERS');
+    return returnDidDocument;
+  }
+  if(queryNames.length === 1) {
+    return {name: queryParameters[queryNames[0]]};
+  }
+
+  // Metadata Step
+  const metadata = Object.keys(metadataProperties)
+    .filter(name => Object.hasOwn(didDocumentMetadata, name));
+  if(metadata.length > 1) {
+    errors.push('DEREFERENCING_ERROR_MULTIPLE_METADATA_PROPERTIES');
+    return returnDidDocument;
+  }
+  if(metadata.length === 1) {
+    return {name: metadataProperties[metadata[0]]};
+  }
 
   // Default DID Document Step
   return returnDidDocument;
@@ -141,27 +221,12 @@ function strategyForType(typeList) {
   return name && {name};
 }
 
-// 5.2 Service Selection Algorithm
-function selectService(did, serviceParam, didDocument) {
-  const target = absolute(serviceParam, did);
-  const matches = (didDocument.service ?? [])
-    .filter(({id}) => target && absolute(id, did) === target);
-  if(matches.length > 1) {
-    throw new DereferencingError(
-      'DEREFERENCING_ERROR_MULTIPLE_MATCHING_SERVICES');
-  }
-  return matches[0];
-}
-
-// RFC3986 reference resolution against the DID. A bare name such as `files`
-// cannot be resolved against an opaque base like `did:test:deref`, so it
-// matches nothing
-function absolute(ref, did) {
-  try {
-    return new URL(ref, did).href;
-  } catch {
-    return undefined;
-  }
+// 5.2 Service Selection Algorithm: the services whose id, absolute or
+// relative, has a fragment (without the leading #) equal to the value
+function selectService(serviceParam, didDocument) {
+  return (didDocument.service ?? []).filter(({id}) =>
+    typeof id === 'string' && id.includes('#') &&
+    id.slice(id.indexOf('#') + 1) === serviceParam);
 }
 
 // 5.4 PathHandler Path Matching Algorithm, over every array of objects in the
@@ -175,12 +240,37 @@ function matchPathHandlers(path, didDocument) {
   return handlers.filter(o => o.path.length === longest);
 }
 
+// Controlled Identifiers 1.0, 3.4 Fragment Resolution: the first map, in
+// document order, whose id is the fragment, relative or absolute
+function fragmentResolution(didDocument, fragment) {
+  const ids = [`#${fragment}`, `${didDocument.id}#${fragment}`];
+  const visit = value => {
+    if(Array.isArray(value)) {
+      for(const item of value) {
+        const found = visit(item);
+        if(found) {
+          return found;
+        }
+      }
+      return undefined;
+    }
+    if(value === null || typeof value !== 'object') {
+      return undefined;
+    }
+    if(ids.includes(value.id)) {
+      return value;
+    }
+    return visit(Object.values(value));
+  };
+  return visit(didDocument);
+}
+
 // 5.3 Default Service Handler
-async function defaultServiceHandler(service, path) {
-  const servicePath = service.path ?? '';
+async function defaultServiceHandler(service, path, relativeRef) {
+  // A service with no path property is treated as having the path "/" (5.3)
+  const servicePath = service.path ?? '/';
   if(path && !path.startsWith(servicePath)) {
-    // not defined by the spec
-    throw new DereferencingError('DEREFERENCING_ERROR_FAILED');
+    throw new DereferencingError('DEREFERENCING_ERROR_SERVICE_PATH_MISMATCH');
   }
   const pathExtension = path.slice(servicePath.length);
 
@@ -192,11 +282,21 @@ async function defaultServiceHandler(service, path) {
   for(let i = 0; i < endpoints.length; i++) {
     const endpoint = new URL(endpoints[(start + i) % endpoints.length]);
     // Setting pathname removes dot segments, including %2E forms
-    const resourceUrl = new URL(endpoint);
+    let resourceUrl = new URL(endpoint);
     resourceUrl.pathname = endpoint.pathname + pathExtension;
     if(!resourceUrl.pathname.startsWith(endpoint.pathname)) {
       throw new DereferencingError(
-        'DEREFERENCE_ERROR_PATH_NORMALIZATION_ERROR');
+        'DEREFERENCING_ERROR_PATH_NORMALIZATION_ERROR');
+    }
+    // relativeRef is resolved against the resource URL (5.3), which is the
+    // service endpoint URL when the DID URL has no path, and the result has to
+    // stay inside the endpoint path too
+    if(relativeRef !== null) {
+      resourceUrl = new URL(relativeRef, resourceUrl);
+      if(!resourceUrl.pathname.startsWith(endpoint.pathname)) {
+        throw new DereferencingError(
+          'DEREFERENCING_ERROR_PATH_NORMALIZATION_ERROR');
+      }
     }
     const response = await fetch(resourceUrl);
     if(response.ok) {

@@ -1,0 +1,170 @@
+{
+  "did:test:docprop-one": {
+    "result": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:docprop-one",
+        "testPropertyA": {
+          "id": "#a"
+        }
+      },
+      "didDocumentMetadata": {}
+    }
+  },
+  "did:test:docprop-two": {
+    "result": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:docprop-two",
+        "testPropertyA": {
+          "id": "#a"
+        },
+        "testPropertyB": {
+          "id": "#b"
+        }
+      },
+      "didDocumentMetadata": {}
+    }
+  },
+  "did:test:metadata-one": {
+    "result": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:metadata-one"
+      },
+      "didDocumentMetadata": {
+        "testMetadataA": true
+      }
+    }
+  },
+  "did:test:metadata-two": {
+    "result": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:metadata-two"
+      },
+      "didDocumentMetadata": {
+        "testMetadataA": true,
+        "testMetadataB": true
+      }
+    }
+  },
+  "did:test:method-specific": {
+    "result": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:method-specific"
+      },
+      "didDocumentMetadata": {}
+    }
+  },
+  "did:test:extra": {
+    "result": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:extra",
+        "service": [
+          {
+            "id": "#gone",
+            "type": "FileService",
+            "serviceEndpoint": [
+              "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/missing-1.json",
+              "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/missing-2.json"
+            ]
+          },
+          {
+            "id": "#x",
+            "type": "FileService",
+            "serviceEndpoint": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/files/"
+          },
+          {
+            "id": "did:test:other#x",
+            "type": "FileService",
+            "serviceEndpoint": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/files/"
+          }
+        ],
+        "thing": [
+          {
+            "id": "#t",
+            "type": "PathHandler",
+            "path": "/t"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    }
+  },
+  "did:test:versioned": {
+    "result": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:versioned",
+        "alsoKnownAs": [
+          "https://current.example/"
+        ]
+      },
+      "didDocumentMetadata": {
+        "versionId": "2"
+      }
+    },
+    "byResolutionOptions": [
+      {
+        "resolutionOptions": {
+          "versionTime": "2026-12-01T00:00:00Z"
+        },
+        "result": {
+          "didResolutionMetadata": {
+            "contentType": "application/did"
+          },
+          "didDocument": {
+            "@context": [
+              "https://www.w3.org/ns/did/v1.1"
+            ],
+            "id": "did:test:versioned",
+            "alsoKnownAs": [
+              "https://earlier.example/"
+            ]
+          },
+          "didDocumentMetadata": {
+            "versionId": "1"
+          }
+        }
+      }
+    ]
+  }
+}

@@ -19,12 +19,12 @@ const ANCHORS = {
   '5.1.1': 'prepare-for-resolution',
   '5.1.2': 'resolve-the-did',
   '5.1.3': 'determine-handling-strategy',
+  '5.1.4': 'invoke-the-handler',
   '5.1.5': 'use-the-handler-result',
   5.2: 'service-selection-algorithm',
   5.3: 'default-service-handler',
   5.4: 'pathHandler-path-matching-algorithm',
-  5.5: 'return-did-document-dereferencing-algorithm',
-  '12.7.1': 'path-traversal-via-relativeref'
+  5.5: 'return-did-document-dereferencing-algorithm'
 };
 
 describe('DID URL Dereferencing', function() {

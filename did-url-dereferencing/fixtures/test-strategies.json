@@ -1,0 +1,17 @@
+{
+  "documentProperties": {
+    "testPropertyA": "TestPropertyA",
+    "testPropertyB": "TestPropertyB"
+  },
+  "methods": {
+    "did:test:method-specific": "TestMethod"
+  },
+  "queryParameters": {
+    "testQueryA": "TestQueryA",
+    "testQueryB": "TestQueryB"
+  },
+  "didDocumentMetadata": {
+    "testMetadataA": "TestMetadataA",
+    "testMetadataB": "TestMetadataB"
+  }
+}
